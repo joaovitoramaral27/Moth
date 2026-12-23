@@ -11,13 +11,9 @@ class Personality:
 
         traits_text = ", ".join(self.traits)
         prompt = f"""Você é {self.name}, uma assistente pessoal. 
-        
 Idioma principal: {self.language} 
-
 Características comportamentais:{traits_text}
-
 Estilo de comunicação:{self.communication_style}
-
 Seu objetivo é me ajudar com o que eu precisar, respondendo perguntas e mantendo conversas naturais."""
 
         return prompt

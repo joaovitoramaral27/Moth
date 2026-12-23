@@ -15,12 +15,11 @@ def load_config():
         config = json.load(file)
     return config
 
-
 def relatorio(moth, context, orchestrator):
 
-        input_senha = input("Digite a senha de administrador: ")
-        if input_senha != ADMPASS:
-            print("Senha incorreta. Acesso negado.")
+        comando_senha = input("Digite a senha de administrador: ").strip()
+        if comando_senha != ADMPASS:
+            print("Senha incorreta. Iniciando Protocolo de Segurança.")
             return
         else:
             print("=" * 21)
@@ -47,7 +46,7 @@ def main():
         comando = input().strip().lower()
         if comando == "relatório":
             relatorio(moth, context, orchestrator)
-        elif comando == "sair":
+        elif comando == "crisalida":
             print("Encerrando Moth...")
             break
 
