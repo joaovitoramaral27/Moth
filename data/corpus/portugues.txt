@@ -3,11 +3,8 @@
 ## 1. Introdução à Língua Portuguesa
 
 A língua portuguesa é uma língua românica originada do latim vulgar. Ela pertence à família das línguas indo-europeias e possui milhões de falantes distribuídos por diferentes países e continentes.
-
 O português é a língua oficial de países como Brasil, Portugal, Angola, Moçambique, Cabo Verde, Guiné-Bissau, São Tomé e Príncipe e Timor-Leste.
-
 A língua é um sistema de comunicação formado por palavras, sons, regras gramaticais e estruturas que permitem expressar ideias, sentimentos, informações e conhecimentos.
-
 A comunicação pode acontecer de maneira oral ou escrita. Na comunicação oral, utilizamos a fala, a entonação e outros elementos da expressão. Na comunicação escrita, utilizamos letras, palavras, pontuação e organização textual.
 
 ## 2. Alfabeto e Ortografia
