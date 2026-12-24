@@ -1,0 +1,28 @@
+DIALOGO ENTRE UM REFUGIADO E UMA RECEPCIONISTA
+
+REFUGIADO: Oi, com licença. Gostaria de saber como chegar ao centro de ajuda comunitária perto de Liechtenstein.
+RECEPCIONISTA: Você se refere ao centro de ajuda de Wartau?
+REFUGIADO: Na verdade, não sei exatamente onde fica. Meu pai deixou uma carta dizendo apenas que estava perto de Liechtenstein.
+RECEPCIONISTA: Qual é o nome do seu pai? Posso tentar encontrá-lo no sistema e descobrir para qual centro de ajuda ele foi encaminhado.
+REFUGIADO: O nome dele é Stefan Weiss. Stefan Heinrich Weiss.
+RECEPCIONISTA: Certo, vou procurar no sistema.
+REFUGIADO: Beleza... Então, esse lugar mudou bastante desde a última vez que vim.
+RECEPCIONISTA: Você veio quando?
+REFUGIADO: No dia doze, para fazer minha inscrição na universidade. Era você quem estava na recepção naquele dia?
+RECEPCIONISTA: Não, era minha irmã e eu encontrei o perfil do seu pai, ele realmente foi enviado para Wartau.
+REFUGIADO: Existe alguma maneira que eu possa chegar até lá? 
+RECEPCIONISTA: Somente transporte próprio, você deve ter ficado sabendo que os ônibus pararam.
+REFUGIADO: Não teria algum transporte disponível?
+RECEPCIONISTA: Posso fazer a solicitação, mas levaria de horas ou até dias, a linha está muito cheia recentemente.
+REFUGIADO: Entendi.  Vou andando até lá, então. Obrigado pela informação.
+
+DIALOGO ENTRE UM TERAPEUTA E UM PACIENTE
+
+TERAPEUTA: Como se sente?
+PACIENTE: Eu to bem, isso não é nada de mais, é só o preço a se pagar...
+TERAPEUTA: Pagar pelo quê? Você não fez nada errado.
+PACIENTE: Não preciso de palavras bonitas, eu sei o que fiz, e agora é consertar meus erros e seguir em frente.
+TERAPEUTA: Certo... Então vamos fazer assim. Quando terminarmos a sessão, eu te pago um bolo enorme e te libero para voltar para casa.
+PACIENTE: Acha que bolos irão me deixar melhor?
+TERAPEUTA: Claro que não.
+PACIENTE: Pois você ta certo, eu amo bolo.

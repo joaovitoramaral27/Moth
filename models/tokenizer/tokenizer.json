@@ -1,0 +1,6955 @@
+{
+    "vocab": {
+        "O ": 0,
+        "ion": 1,
+        " U": 2,
+        "ais, ": 3,
+        "oss": 4,
+        "estão ": 5,
+        "representam ": 6,
+        "u, ": 7,
+        "menin": 8,
+        "pre": 9,
+        "circun": 10,
+        "is ": 11,
+        "termin": 12,
+        " e ": 13,
+        "amanhã": 14,
+        ".\n\nOs artig": 15,
+        "tam": 16,
+        "quando ": 17,
+        "na": 18,
+        "Aquele hom": 19,
+        "afé": 20,
+        "tem": 21,
+        ". Exempl": 22,
+        "des": 23,
+        "A ": 24,
+        "anç": 25,
+        "a per": 26,
+        "oração ": 27,
+        "estav": 28,
+        "dev": 29,
+        "on": 30,
+        "gên": 31,
+        "no texto": 32,
+        "estabelec": 33,
+        "Stef": 34,
+        "Bras": 35,
+        "PA": 36,
+        "parágraf": 37,
+        "b": 38,
+        ".\n\nUm texto ": 39,
+        "estabelecem ": 40,
+        "present": 41,
+        "utilizados em ": 42,
+        ".\n\nOs pronomes ": 43,
+        "óri": 44,
+        "Substantivos ": 45,
+        ".\n\nA ": 46,
+        "sentido ": 47,
+        "fabe": 48,
+        "o de uma ": 49,
+        "al de ": 50,
+        "oni": 51,
+        "de ": 52,
+        "<unk>": 53,
+        "a ou ": 54,
+        "reu pel": 55,
+        "o expressa ": 56,
+        "ém, ": 57,
+        "portugu": 58,
+        "REFUGIA": 59,
+        "envol": 60,
+        "númer": 61,
+        "os.\n\nEles podem indicar ": 62,
+        "úl": 63,
+        "Ent": 64,
+        "U": 65,
+        "ada e ": 66,
+        "ín": 67,
+        "sujei": 68,
+        "sub": 69,
+        "regr": 70,
+        "pró": 71,
+        "independ": 72,
+        "temp": 73,
+        ".\n- El": 74,
+        "id": 75,
+        "os de ": 76,
+        "as que ": 77,
+        "em que ": 78,
+        "Pr": 79,
+        "expressões ": 80,
+        "pl": 81,
+        "comunic": 82,
+        "al acrescenta ": 83,
+        "parágra": 84,
+        "bol": 85,
+        "utilizados para ": 86,
+        "pessoas do discurso": 87,
+        "de acor": 88,
+        "a perto de L": 89,
+        "al está relacion": 90,
+        "0": 91,
+        "os ou ": 92,
+        "a\n\nA língua portugues": 93,
+        "dia ": 94,
+        "REFU": 95,
+        "ident": 96,
+        "final ": 97,
+        "amin": 98,
+        "e.\n\nAdvérbios de ": 99,
+        "atem": 100,
+        "ut": 101,
+        "st": 102,
+        "ce": 103,
+        "\n\nA ": 104,
+        "cip": 105,
+        "duzir ": 106,
+        "IA": 107,
+        "esp": 108,
+        "frase ": 109,
+        "atribu": 110,
+        "uni": 111,
+        "Ver": 112,
+        "gra": 113,
+        "a ": 114,
+        "Posso ": 115,
+        "a.\n\n## 1": 116,
+        "antes ": 117,
+        "idade": 118,
+        "ele ": 119,
+        "palavr": 120,
+        "enumer": 121,
+        "idades ": 122,
+        "prefix": 123,
+        "cent": 124,
+        "organização ": 125,
+        "aç": 126,
+        "deve consider": 127,
+        ".\n\nO objeto ": 128,
+        "adas ": 129,
+        "el": 130,
+        "intel": 131,
+        "por ": 132,
+        "cho": 133,
+        "E": 134,
+        "6": 135,
+        "ar com ": 136,
+        "a n": 137,
+        "a perto de Liechten": 138,
+        "os, expressões ": 139,
+        "sentimentos, ": 140,
+        "8": 141,
+        "Su": 142,
+        "depen": 143,
+        "país": 144,
+        "a perto de Liechtenst": 145,
+        "no ": 146,
+        "pronú": 147,
+        "situ": 148,
+        "si": 149,
+        "int": 150,
+        "pont": 151,
+        "de maneira ": 152,
+        "h": 153,
+        "Língua ": 154,
+        "que trans": 155,
+        "ado.\n- ": 156,
+        "ein": 157,
+        "sequ": 158,
+        "fel": 159,
+        "inform": 160,
+        "DIALOGO ENTRE": 161,
+        "na ": 162,
+        "aci": 163,
+        "dist": 164,
+        "conjugação: verbos ": 165,
+        "ess": 166,
+        "fic": 167,
+        "di": 168,
+        "W": 169,
+        "ada": 170,
+        "O": 171,
+        ".\n\nA": 172,
+        "quele ": 173,
+        "ain": 174,
+        "dvérbi": 175,
+        "é": 176,
+        "as ou m": 177,
+        "## ": 178,
+        "o da ": 179,
+        "entre": 180,
+        "der": 181,
+        "preposição obrig": 182,
+        "sí": 183,
+        "Aquele h": 184,
+        "trav": 185,
+        "estad": 186,
+        "DIALOGO ": 187,
+        ".\n\n": 188,
+        "direto complementa o sentido de um verbo ": 189,
+        "ante": 190,
+        "letr": 191,
+        "escol": 192,
+        "verbos ": 193,
+        "diferentes manei": 194,
+        ".\n\nExemplos: ": 195,
+        "significados ": 196,
+        "seres ou ": 197,
+        "centro de aju": 198,
+        "Wart": 199,
+        "rel": 200,
+        "contexto": 201,
+        "Por": 202,
+        "expressar ": 203,
+        "RECEPCIONI": 204,
+        "núm": 205,
+        "ost": 206,
+        "um": 207,
+        "oç": 208,
+        "ativas ": 209,
+        "texto ": 210,
+        "c": 211,
+        "q": 212,
+        "palavra pode ": 213,
+        "envolve ": 214,
+        "nom": 215,
+        "é o ": 216,
+        "f": 217,
+        "represent": 218,
+        "a relação entre ": 219,
+        "pergu": 220,
+        "cl": 221,
+        "encontrou ": 222,
+        "podem ser cl": 223,
+        "vírgul": 224,
+        "informações e conhecim": 225,
+        "PACIEN": 226,
+        "como ": 227,
+        "ord": 228,
+        "2. Con": 229,
+        "lar": 230,
+        "fund": 231,
+        "ári": 232,
+        "p": 233,
+        "hor": 234,
+        "no sistem": 235,
+        "apresenta ": 236,
+        "\n\n": 237,
+        "a inteligente.\n- ": 238,
+        "inteligente.\n- ": 239,
+        "sur": 240,
+        "nada ": 241,
+        "as d": 242,
+        "as: ": 243,
+        "ambi": 244,
+        "pessoas do dis": 245,
+        "escrit": 246,
+        "Weiss": 247,
+        "bor": 248,
+        "ação, ": 249,
+        "RECEPCI": 250,
+        "eu ": 251,
+        "ênfas": 252,
+        "a das ": 253,
+        "instru": 254,
+        "oc": 255,
+        "semelhantes, ": 256,
+        "se ": 257,
+        "alav": 258,
+        ".": 259,
+        "de um ": 260,
+        "definid": 261,
+        "Língu": 262,
+        "trans": 263,
+        "podem variar ": 264,
+        "linguísticas ": 265,
+        "1. ": 266,
+        "substantiv": 267,
+        "dis": 268,
+        "a perto de ": 269,
+        "con": 270,
+        "ntônim": 271,
+        "dire": 272,
+        "#": 273,
+        "xíton": 274,
+        "trab": 275,
+        "ísticas ": 276,
+        "portanto, ": 277,
+        "r ": 278,
+        "os, ": 279,
+        ". Exemplos: ": 280,
+        "fo": 281,
+        "você ": 282,
+        "dad": 283,
+        "os: ": 284,
+        "reu pelo par": 285,
+        "uma mens": 286,
+        "idade ": 287,
+        "de outr": 288,
+        "o.\n- ": 289,
+        "... E": 290,
+        "própr": 291,
+        "em, ": 292,
+        "ú": 293,
+        "ar o ": 294,
+        "long": 295,
+        "r": 296,
+        "ideias e ": 297,
+        "está muito ": 298,
+        "escrita. ": 299,
+        "vírgu": 300,
+        "agem ": 301,
+        "org": 302,
+        "ex": 303,
+        "REFUGIAD": 304,
+        "?\nRECEPCIONISTA: ": 305,
+        "ser": 306,
+        "recur": 307,
+        "ocabulári": 308,
+        "cois": 309,
+        "as e ": 310,
+        "posição ": 311,
+        "contin": 312,
+        "ó": 313,
+        "derivação ": 314,
+        "Poss": 315,
+        "jei": 316,
+        "pessoa, ": 317,
+        "ao centro de ajuda ": 318,
+        "je": 319,
+        "Pron": 320,
+        "está mui": 321,
+        "xítonas são palavras ": 322,
+        "relações ": 323,
+        "dic": 324,
+        "vír": 325,
+        "para ": 326,
+        "determinadas ": 327,
+        "acresc": 328,
+        "Cer": 329,
+        "árvor": 330,
+        "acontecim": 331,
+        "term": 332,
+        "trabal": 333,
+        "países ": 334,
+        "DIALO": 335,
+        "definidos são: ": 336,
+        "vers": 337,
+        "al": 338,
+        "..": 339,
+        "Stefan ": 340,
+        "ví": 341,
+        "liter": 342,
+        "direto ": 343,
+        "Conc": 344,
+        "outr": 345,
+        "preposição ob": 346,
+        "professor": 347,
+        "os int": 348,
+        "RECE": 349,
+        "o contexto ": 350,
+        "cion": 351,
+        "min": 352,
+        "indicam ": 353,
+        "elh": 354,
+        "xítonas são palavras cuj": 355,
+        "entes": 356,
+        "o, ": 357,
+        "REFUGIADO: ": 358,
+        "pro": 359,
+        "árv": 360,
+        "expressões": 361,
+        "important": 362,
+        "man": 363,
+        "reg": 364,
+        "até ": 365,
+        "al é ": 366,
+        "?\n": 367,
+        "TER": 368,
+        ",": 369,
+        "direto complementa o ": 370,
+        "última sílaba é ": 371,
+        "ação.\n\n": 372,
+        "utiliz": 373,
+        "ar uma ": 374,
+        "a\n\nA ": 375,
+        "bastant": 376,
+        "Brasil, ": 377,
+        "T": 378,
+        "natu": 379,
+        "e e ": 380,
+        "lá": 381,
+        ". Exemplo: ": 382,
+        "RECEPCIONISTA: ": 383,
+        "ões, ": 384,
+        "podem ": 385,
+        "conec": 386,
+        "possui ": 387,
+        "í": 388,
+        "Língua Portugu": 389,
+        "fer": 390,
+        "ente": 391,
+        "Os ": 392,
+        "es, ": 393,
+        "7": 394,
+        "entre ": 395,
+        "al e ": 396,
+        "gêner": 397,
+        ".\n\nOs ar": 398,
+        "fá": 399,
+        "... Ent": 400,
+        "iment": 401,
+        "a.\n- C": 402,
+        "I, ": 403,
+        "pessoas do ": 404,
+        "estados, ": 405,
+        "depende ": 406,
+        "DIALOG": 407,
+        "pesso": 408,
+        ".\nTERAPEUTA: ": 409,
+        "ol": 410,
+        "RECEP": 411,
+        "Linguagem": 412,
+        "ação e ": 413,
+        "Portu": 414,
+        ":\n- ": 415,
+        "compar": 416,
+        "capacidad": 417,
+        "carac": 418,
+        "Na comunicação ": 419,
+        "s": 420,
+        "essiv": 421,
+        "o ": 422,
+        "vez ": 423,
+        "estabelecem relações entre ": 424,
+        "determinado ": 425,
+        "as ": 426,
+        "ar": 427,
+        "an": 428,
+        "lic": 429,
+        "aminh": 430,
+        "direto complementa o sentid": 431,
+        "bli": 432,
+        "corresponde ": 433,
+        "diretamente ": 434,
+        "elementos ": 435,
+        "sider": 436,
+        "se": 437,
+        "X": 438,
+        "são: ": 439,
+        "3. ": 440,
+        "significado de uma ": 441,
+        "tu": 442,
+        ".\n\nO pont": 443,
+        " ": 444,
+        "ens, ": 445,
+        "de acordo ": 446,
+        "um ": 447,
+        "O v": 448,
+        "\n- ": 449,
+        "ta ": 450,
+        "vírgula separa ": 451,
+        "adjetiv": 452,
+        "ar.\n- ": 453,
+        "sufix": 454,
+        ". El": 455,
+        "en": 456,
+        "erênci": 457,
+        "cachor": 458,
+        "âmpad": 459,
+        "anim": 460,
+        "ou ": 461,
+        "não ": 462,
+        "oração": 463,
+        "profess": 464,
+        "das ": 465,
+        "nú": 466,
+        "capacidade de ": 467,
+        "a par": 468,
+        "circ": 469,
+        ".\n\nA variação ": 470,
+        "sus": 471,
+        "deix": 472,
+        "âmp": 473,
+        "importante ": 474,
+        "de acordo com ": 475,
+        "transpor": 476,
+        "ocê ": 477,
+        "ível": 478,
+        "caracter": 479,
+        "enta ": 480,
+        "precis": 481,
+        "português ": 482,
+        "cotidi": 483,
+        ".\n\nE": 484,
+        "alm": 485,
+        "são ": 486,
+        "pid": 487,
+        "qualidades, ": 488,
+        "ado ": 489,
+        "pode represent": 490,
+        "Clar": 491,
+        "cachorr": 492,
+        "esco": 493,
+        "DIAL": 494,
+        "palavras, ": 495,
+        "au": 496,
+        "l": 497,
+        "íci": 498,
+        "reais ou ": 499,
+        "err": 500,
+        "são palavras ": 501,
+        "os.\n\nExempl": 502,
+        "es ": 503,
+        "u ": 504,
+        "eira ": 505,
+        "foi ": 506,
+        "receb": 507,
+        "F": 508,
+        "es": 509,
+        "podem indicar ": 510,
+        "x": 511,
+        "ância ": 512,
+        "comp": 513,
+        "a.\n- Os menin": 514,
+        "sent": 515,
+        "árvore, ": 516,
+        "alavr": 517,
+        "íngu": 518,
+        "da": 519,
+        "cri": 520,
+        "as, ": 521,
+        "pú": 522,
+        "ístic": 523,
+        "lon": 524,
+        "â": 525,
+        "bu": 526,
+        "são palavras que ": 527,
+        "diferentes man": 528,
+        "os.\n\nEles ": 529,
+        "v": 530,
+        "Qu": 531,
+        "ac": 532,
+        "acontec": 533,
+        "ari": 534,
+        "mud": 535,
+        "ais ou ": 536,
+        "palavra ": 537,
+        "por": 538,
+        "Não ": 539,
+        "travess": 540,
+        "a e ": 541,
+        "Língua Portugues": 542,
+        "lingu": 543,
+        "a. ": 544,
+        "minha ": 545,
+        "per": 546,
+        "idei": 547,
+        "abe": 548,
+        "os indicam ": 549,
+        "alfabe": 550,
+        "Est": 551,
+        "em que é ": 552,
+        "ativas: ": 553,
+        "cir": 554,
+        "ár": 555,
+        "for": 556,
+        ". Con": 557,
+        "nt": 558,
+        ".\n\nA derivação ": 559,
+        "a": 560,
+        "lug": 561,
+        "centro de ajuda ": 562,
+        "ag": 563,
+        "informações que ": 564,
+        "oxítonas são palavras cuja ": 565,
+        "verb": 566,
+        "naturez": 567,
+        "agem": 568,
+        "a.\n\nA ": 569,
+        "transporte ": 570,
+        "entro de ": 571,
+        "pron": 572,
+        "apresentar uma ": 573,
+        "ribu": 574,
+        "cuj": 575,
+        "cachorro ": 576,
+        "corr": 577,
+        "bas": 578,
+        "ica ": 579,
+        "tic": 580,
+        "dia": 581,
+        "it": 582,
+        "ecess": 583,
+        "textu": 584,
+        "dem ": 585,
+        "os": 586,
+        "at": 587,
+        "ei": 588,
+        "contr": 589,
+        "computador ": 590,
+        "e": 591,
+        "su": 592,
+        "pret": 593,
+        "significado ": 594,
+        "es, objet": 595,
+        ".\n\nUma ": 596,
+        "ais": 597,
+        "amente, ": 598,
+        "palavra.\n\nExemplo: feliz": 599,
+        "M": 600,
+        "conjugação: verbos terminados em ": 601,
+        "mo": 602,
+        "igu": 603,
+        ".\n": 604,
+        "apresentam ": 605,
+        "es\n\n": 606,
+        "bonit": 607,
+        "Talvez ": 608,
+        "car": 609,
+        "REFUGIADO": 610,
+        "os\n\n": 611,
+        "sem": 612,
+        "parte ": 613,
+        "ção ": 614,
+        "ânci": 615,
+        "com": 616,
+        "ente ": 617,
+        "tugu": 618,
+        "ad": 619,
+        "2": 620,
+        "podem ser ": 621,
+        ".\n\nExemplos:\n- C": 622,
+        "5": 623,
+        "anh": 624,
+        "tir": 625,
+        "relação ": 626,
+        ".\n\nOs artigos ": 627,
+        "semelhant": 628,
+        "xí": 629,
+        ".\n\nExemplos:\n- ": 630,
+        "seres ": 631,
+        "gráfico": 632,
+        ".\n\nUm texto co": 633,
+        "Aquele homem ": 634,
+        "ente.\n- ": 635,
+        "ans": 636,
+        "coti": 637,
+        "estru": 638,
+        "ente apresenta ": 639,
+        "gênero e númer": 640,
+        "lugar": 641,
+        "princip": 642,
+        "preposição obrigatóri": 643,
+        "Estu": 644,
+        "mit": 645,
+        "and": 646,
+        "DIA": 647,
+        "cu": 648,
+        "nature": 649,
+        "Você ": 650,
+        "proc": 651,
+        "ocabul": 652,
+        "principais ": 653,
+        ".\n\nOs pron": 654,
+        "que": 655,
+        "ar ": 656,
+        "ri": 657,
+        "conjunt": 658,
+        "ic": 659,
+        "rtig": 660,
+        "a de ": 661,
+        "concord": 662,
+        "apresentar ": 663,
+        ".\nREFUGIADO: ": 664,
+        "de": 665,
+        "ist": 666,
+        "a na ": 667,
+        "ger": 668,
+        "ado": 669,
+        "identific": 670,
+        "gun": 671,
+        "ativo expressa ": 672,
+        "fazem ": 673,
+        "ont": 674,
+        "E, ": 675,
+        "cotidian": 676,
+        "sílab": 677,
+        "I": 678,
+        "consider": 679,
+        "str": 680,
+        "form": 681,
+        "relacionadas à ": 682,
+        "mes": 683,
+        "Ex": 684,
+        "iv": 685,
+        "compreens": 686,
+        "da ": 687,
+        "vari": 688,
+        "DIALOGO ENT": 689,
+        "outros ": 690,
+        "El": 691,
+        "frases": 692,
+        "al ou ": 693,
+        "elem": 694,
+        "última sílaba é a mais for": 695,
+        "são palavras utilizadas para ": 696,
+        "Portugu": 697,
+        "rocha.\n\nA ": 698,
+        "sílabas": 699,
+        "ativ": 700,
+        "o estud": 701,
+        "ir": 702,
+        "que ": 703,
+        ".\n\nExemplos": 704,
+        "feliz": 705,
+        ". E": 706,
+        "ícit": 707,
+        "em": 708,
+        "possu": 709,
+        "dos ": 710,
+        "ados em ": 711,
+        "de, ": 712,
+        "amente e ": 713,
+        "ais para ": 714,
+        ".\n\nAdvérbios de ": 715,
+        "está": 716,
+        "ações": 717,
+        "o de um verbo ": 718,
+        "RECEPCIONIS": 719,
+        "4": 720,
+        "Eu ": 721,
+        "o: ": 722,
+        "tempo": 723,
+        "sistem": 724,
+        "hip": 725,
+        "ões": 726,
+        "utador": 727,
+        "gu": 728,
+        "comb": 729,
+        "bst": 730,
+        "te ": 731,
+        "o que ": 732,
+        "-": 733,
+        "as de ": 734,
+        "tr": 735,
+        "PACIENTE: ": 736,
+        "assi": 737,
+        "Wei": 738,
+        "é uma ": 739,
+        "pois": 740,
+        "idad": 741,
+        "sign": 742,
+        "mú": 743,
+        "também ": 744,
+        "m": 745,
+        "du": 746,
+        "os ": 747,
+        "om": 748,
+        "tant": 749,
+        "computador": 750,
+        "o acento ": 751,
+        "ss": 752,
+        "sobr": 753,
+        "log": 754,
+        "acompanham ": 755,
+        "ser ": 756,
+        "está ": 757,
+        "ant": 758,
+        "feit": 759,
+        "sem ": 760,
+        "to, ": 761,
+        "togra": 762,
+        "agor": 763,
+        "am": 764,
+        "ém": 765,
+        "pass": 766,
+        "dependendo ": 767,
+        "Aquele ": 768,
+        " UM ": 769,
+        "ên": 770,
+        "uma ação ": 771,
+        "de a": 772,
+        ".\n\n## ": 773,
+        ".\n\nA or": 774,
+        "al está ": 775,
+        "is": 776,
+        "a\n\n": 777,
+        "capacidade ": 778,
+        "apen": 779,
+        "li": 780,
+        "tur": 781,
+        "roc": 782,
+        "dei": 783,
+        "bstantiv": 784,
+        "Wartau": 785,
+        "mens": 786,
+        ".\n\nExemplos:\n- O ": 787,
+        ". Exemplo: Eu estud": 788,
+        "acomp": 789,
+        "g": 790,
+        "qu": 791,
+        ".\n\nO ponto de ": 792,
+        "paí": 793,
+        "partes ": 794,
+        "trabalh": 795,
+        "djetiv": 796,
+        "síl": 797,
+        "ecim": 798,
+        "língu": 799,
+        "fundament": 800,
+        "última sílab": 801,
+        "matem": 802,
+        "i": 803,
+        "noss": 804,
+        "loc": 805,
+        "ensin": 806,
+        "do.\n- ": 807,
+        "cas": 808,
+        "Tex": 809,
+        "ament": 810,
+        "Or": 811,
+        "Pre": 812,
+        "d": 813,
+        "informações ": 814,
+        "Uma ": 815,
+        "depend": 816,
+        "preposição obrigatória.\n\nExemplo: ": 817,
+        "contex": 818,
+        "língua ": 819,
+        "determinando ": 820,
+        "envolv": 821,
+        "clarez": 822,
+        "ênci": 823,
+        "Express": 824,
+        "e ": 825,
+        "o.\n\nA ": 826,
+        "fras": 827,
+        "ou": 828,
+        "roch": 829,
+        ".\n\n## 2": 830,
+        "er": 831,
+        "a, ": 832,
+        "TERAPEUTA: ": 833,
+        "nome ": 834,
+        "fici": 835,
+        "mui": 836,
+        "compre": 837,
+        "ver": 838,
+        "# ": 839,
+        "ainda ": 840,
+        "indicar ": 841,
+        "Verb": 842,
+        "informações e con": 843,
+        "utad": 844,
+        "de.\n- ": 845,
+        "orm": 846,
+        ".\nRECEPCIONISTA: ": 847,
+        "deve ": 848,
+        "os são palavras que apresentam ": 849,
+        "combin": 850,
+        "mesma ": 851,
+        "predic": 852,
+        "Z": 853,
+        "ente e ": 854,
+        "direto complem": 855,
+        "Ste": 856,
+        "junções ": 857,
+        "av": 858,
+        "tri": 859,
+        "RE": 860,
+        "acont": 861,
+        "vérbi": 862,
+        "A, ": 863,
+        "acontecer": 864,
+        "estabel": 865,
+        "ab": 866,
+        "Y": 867,
+        ", ": 868,
+        "TA: ": 869,
+        "porque, ": 870,
+        "TERA": 871,
+        "palavras": 872,
+        "os.\n\nOs pronomes ": 873,
+        "vogais ": 874,
+        "corresp": 875,
+        "xítonas ": 876,
+        "preposição ": 877,
+        "Co": 878,
+        "compl": 879,
+        "à": 880,
+        "a perto de Liech": 881,
+        ", per": 882,
+        "eit": 883,
+        "concordância ": 884,
+        "expressa ": 885,
+        "fico": 886,
+        "pará": 887,
+        "onde ": 888,
+        "eg": 889,
+        "endo ": 890,
+        "definidos ": 891,
+        "acion": 892,
+        "verbal utiliza ": 893,
+        "Na ": 894,
+        "dúv": 895,
+        "enç": 896,
+        "reu ": 897,
+        ": ": 898,
+        "rig": 899,
+        "context": 900,
+        "Sinônim": 901,
+        "ções ": 902,
+        "un": 903,
+        "liber": 904,
+        "letras, ": 905,
+        "TA": 906,
+        "Fras": 907,
+        "tamb": 908,
+        "apresent": 909,
+        "relações entre ": 910,
+        "pen": 911,
+        "comunicação ": 912,
+        "Figu": 913,
+        "l, ": 914,
+        "recursos utilizados para ": 915,
+        "conjugação: verbos terminados em -": 916,
+        "a m": 917,
+        "possi": 918,
+        "cor": 919,
+        "inter": 920,
+        "comun": 921,
+        "ob": 922,
+        "determin": 923,
+        "empl": 924,
+        "até lá": 925,
+        "rece": 926,
+        "qualidad": 927,
+        "sti": 928,
+        "xítonas são palavras cuja ": 929,
+        "sentid": 930,
+        ".\n\nA linguagem ": 931,
+        "cert": 932,
+        "J": 933,
+        "comunicação": 934,
+        "ap": 935,
+        "ao ": 936,
+        "utilizamos ": 937,
+        "RECEPCIO": 938,
+        "eira conjugação: verbos terminados em -": 939,
+        "N": 940,
+        "m ": 941,
+        "conjug": 942,
+        "que, ": 943,
+        "pres": 944,
+        "situação ": 945,
+        "signific": 946,
+        "Portug": 947,
+        "relacionadas ": 948,
+        "vel": 949,
+        "az": 950,
+        ".\n- T": 951,
+        "ão, ": 952,
+        "ul": 953,
+        "última ": 954,
+        "Q": 955,
+        "Stefan": 956,
+        "u": 957,
+        "TERAPE": 958,
+        "podem ser classific": 959,
+        "de uma ": 960,
+        "ti": 961,
+        "ra ": 962,
+        "entos": 963,
+        "to e ": 964,
+        "vírgula se": 965,
+        "TERAPEU": 966,
+        "bi": 967,
+        "matemátic": 968,
+        "ais ": 969,
+        "ig": 970,
+        "me": 971,
+        "pe": 972,
+        "ific": 973,
+        "le": 974,
+        "estu": 975,
+        "o de ": 976,
+        "As ": 977,
+        "em que é utilizada": 978,
+        "B": 979,
+        "elo.\n- ": 980,
+        "cap": 981,
+        "inônim": 982,
+        "PACIENTE": 983,
+        "os são palavras que ": 984,
+        "sist": 985,
+        "lib": 986,
+        "possibi": 987,
+        "esc": 988,
+        "fun": 989,
+        "cujo ": 990,
+        ".\n\nAdvérbi": 991,
+        " de ": 992,
+        "ôn": 993,
+        "sentiment": 994,
+        "variar ": 995,
+        "as": 996,
+        "do, ": 997,
+        "características ": 998,
+        "ação das ": 999,
+        "capaci": 1000,
+        "palavra pode apresentar ": 1001,
+        "pode ": 1002,
+        "os são palavras que apresentam significados ": 1003,
+        "reu pelo ": 1004,
+        "interrog": 1005,
+        "ôni": 1006,
+        "tex": 1007,
+        "to": 1008,
+        "CI": 1009,
+        "er ": 1010,
+        "maneira ": 1011,
+        "os\n\nA": 1012,
+        "interro": 1013,
+        "pergunt": 1014,
+        "bstantivos ": 1015,
+        "fazer ": 1016,
+        "deve con": 1017,
+        "ent": 1018,
+        "músic": 1019,
+        "õ": 1020,
+        "poss": 1021,
+        "são": 1022,
+        "ati": 1023,
+        "ênf": 1024,
+        "a perto de Liec": 1025,
+        ".\n\nAs ": 1026,
+        "Mari": 1027,
+        "stitu": 1028,
+        "in": 1029,
+        "tristez": 1030,
+        ".\n\nAs conjunções ": 1031,
+        "possibil": 1032,
+        "trist": 1033,
+        "Al": 1034,
+        "omes ": 1035,
+        "estab": 1036,
+        "ei ": 1037,
+        "vez": 1038,
+        "de comunicação": 1039,
+        "isol": 1040,
+        "o en": 1041,
+        "Tal": 1042,
+        "t": 1043,
+        "palavra.\n\nExemplo: feliz e ": 1044,
+        "ante, ": 1045,
+        "ante ": 1046,
+        "ã": 1047,
+        "indica ": 1048,
+        "press": 1049,
+        "i, ": 1050,
+        "ês ": 1051,
+        ".\n\nA vari": 1052,
+        "ões ": 1053,
+        "bon": 1054,
+        "ções": 1055,
+        ".\nPACIENTE: ": 1056,
+        "co": 1057,
+        "as palavras ": 1058,
+        "ou uma ": 1059,
+        "escri": 1060,
+        "aqu": 1061,
+        ".\n\nOs substantivos ": 1062,
+        "com ": 1063,
+        "part": 1064,
+        "as em ": 1065,
+        "transmi": 1066,
+        ".\n\nO obje": 1067,
+        "TE": 1068,
+        "posi": 1069,
+        "complem": 1070,
+        "pode representar uma ": 1071,
+        "acr": 1072,
+        "última sílaba é a m": 1073,
+        "portant": 1074,
+        "a perto ": 1075,
+        ".\n- As ": 1076,
+        "quant": 1077,
+        "DIALOGO ENTRE UM ": 1078,
+        "mús": 1079,
+        "re": 1080,
+        "po": 1081,
+        "ec": 1082,
+        "grá": 1083,
+        "alidad": 1084,
+        "transmitir ": 1085,
+        "cac": 1086,
+        "rá": 1087,
+        "interpretação ": 1088,
+        "ip": 1089,
+        "cheg": 1090,
+        "declar": 1091,
+        ".\n\nOs ": 1092,
+        "relação entre ": 1093,
+        "tar ": 1094,
+        "texto": 1095,
+        "ão. ": 1096,
+        "organ": 1097,
+        "a se": 1098,
+        "fi": 1099,
+        "alg": 1100,
+        "partic": 1101,
+        "ada ": 1102,
+        "felic": 1103,
+        "em ": 1104,
+        "dade, ": 1105,
+        "utiliza ": 1106,
+        "imag": 1107,
+        "sobre ": 1108,
+        "pai": 1109,
+        "obje": 1110,
+        "que transmit": 1111,
+        "o de um verb": 1112,
+        "própri": 1113,
+        "esão ": 1114,
+        "fal": 1115,
+        "as.\n\nA linguagem ": 1116,
+        "te": 1117,
+        "do seu ": 1118,
+        ".\n\nO ": 1119,
+        "Lingu": 1120,
+        "utilizados ": 1121,
+        "Con": 1122,
+        "o ao ": 1123,
+        "acent": 1124,
+        "uma sequ": 1125,
+        "última sílaba é a mais forte": 1126,
+        "seu ": 1127,
+        "mu": 1128,
+        "modific": 1129,
+        "preposição obrigat": 1130,
+        "did": 1131,
+        "iz": 1132,
+        "ez": 1133,
+        "RECEPCION": 1134,
+        "e, ": 1135,
+        "ônibus ": 1136,
+        "DIALOGO EN": 1137,
+        "j": 1138,
+        "são palavras utilizadas ": 1139,
+        "sig": 1140,
+        "constru": 1141,
+        ", S": 1142,
+        "express": 1143,
+        "ê": 1144,
+        "ç": 1145,
+        "env": 1146,
+        "ação ": 1147,
+        "orações ": 1148,
+        "indic": 1149,
+        "xít": 1150,
+        "a.\n\nExemplo: ": 1151,
+        "br": 1152,
+        "4. A": 1153,
+        "seus ": 1154,
+        "util": 1155,
+        "clar": 1156,
+        "cont": 1157,
+        "sid": 1158,
+        "fix": 1159,
+        "a.\n- Os meninos ": 1160,
+        "Um texto ": 1161,
+        ".\n\nExempl": 1162,
+        "PACI": 1163,
+        "à ": 1164,
+        "verbais ": 1165,
+        "compreen": 1166,
+        "conjugação: verbos termin": 1167,
+        "af": 1168,
+        "é a ": 1169,
+        "ções\n\n": 1170,
+        "vér": 1171,
+        "n": 1172,
+        "em que é utiliz": 1173,
+        "o para ": 1174,
+        "R": 1175,
+        "do ": 1176,
+        ".\n\nSubstantivos ": 1177,
+        "ens": 1178,
+        "Com": 1179,
+        "os substantiv": 1180,
+        "fin": 1181,
+        "antes": 1182,
+        "al acrescenta um ": 1183,
+        "diret": 1184,
+        "o": 1185,
+        "ando ": 1186,
+        "expl": 1187,
+        "mi": 1188,
+        "ou um ": 1189,
+        "s e ": 1190,
+        "a\n\nA língua ": 1191,
+        "palavra.\n\nExemplo: ": 1192,
+        "o:\n- ": 1193,
+        "jetiv": 1194,
+        "bstant": 1195,
+        "ado.\n- Uma ": 1196,
+        "intensidade": 1197,
+        "ch": 1198,
+        "objet": 1199,
+        "aju": 1200,
+        "ras de ": 1201,
+        "considerados ": 1202,
+        "âm": 1203,
+        "sujeito": 1204,
+        "us ": 1205,
+        "átic": 1206,
+        ".\n\nO modo ": 1207,
+        "pr": 1208,
+        "intens": 1209,
+        "regras ": 1210,
+        "diferent": 1211,
+        "uma ": 1212,
+        "Int": 1213,
+        "Figuras de ": 1214,
+        "tig": 1215,
+        ".\n\nOs su": 1216,
+        ".\n\n## 1": 1217,
+        "ras": 1218,
+        "o e ": 1219,
+        "sab": 1220,
+        "conectar ": 1221,
+        "7. ": 1222,
+        "ô": 1223,
+        "enum": 1224,
+        "tografi": 1225,
+        "linguagem ": 1226,
+        "relacion": 1227,
+        "?\nREFUGIADO: ": 1228,
+        "D": 1229,
+        "ru": 1230,
+        "semelh": 1231,
+        "iso": 1232,
+        "cur": 1233,
+        "o e o ": 1234,
+        "ação": 1235,
+        "ro": 1236,
+        "explícit": 1237,
+        "dúvid": 1238,
+        "so, ": 1239,
+        "al acresc": 1240,
+        "a alg": 1241,
+        "a partir ": 1242,
+        "eci": 1243,
+        "nci": 1244,
+        "a perto de Li": 1245,
+        " o ": 1246,
+        "ir ": 1247,
+        "K": 1248,
+        "aí": 1249,
+        "iss": 1250,
+        "al está relacionada ": 1251,
+        "ér": 1252,
+        "jun": 1253,
+        "to ": 1254,
+        "a.\n- ": 1255,
+        "stru": 1256,
+        "a cheg": 1257,
+        "z": 1258,
+        "ca e ": 1259,
+        "ônibu": 1260,
+        "enin": 1261,
+        "vog": 1262,
+        "verbal ": 1263,
+        "intelig": 1264,
+        "indica uma ação ": 1265,
+        "expressam ": 1266,
+        "faz": 1267,
+        "recurs": 1268,
+        "am ": 1269,
+        "up": 1270,
+        "G": 1271,
+        "to e b": 1272,
+        ":": 1273,
+        "reu pelo parque": 1274,
+        "última sílaba é a mais ": 1275,
+        "hecim": 1276,
+        "direto complementa ": 1277,
+        "á": 1278,
+        "pag": 1279,
+        ".\n\nAs con": 1280,
+        "ários": 1281,
+        "e con": 1282,
+        "soci": 1283,
+        " UM": 1284,
+        "Par": 1285,
+        "pronúnci": 1286,
+        "ação de ": 1287,
+        "9": 1288,
+        "contexto ": 1289,
+        "im": 1290,
+        ".\n\nExemplo: ": 1291,
+        "dú": 1292,
+        "a.\n\nOs pronomes ": 1293,
+        "defin": 1294,
+        "- ": 1295,
+        "os e ": 1296,
+        "!": 1297,
+        "anc": 1298,
+        "\n": 1299,
+        "ju": 1300,
+        "deriv": 1301,
+        "ass": 1302,
+        "Exempl": 1303,
+        "uma sequênci": 1304,
+        "est": 1305,
+        "diferentes ": 1306,
+        "inteligentes": 1307,
+        "amanh": 1308,
+        "ós": 1309,
+        "é ": 1310,
+        "do seu pai": 1311,
+        "gr": 1312,
+        "língua e ": 1313,
+        "ter": 1314,
+        "al ": 1315,
+        "dific": 1316,
+        "das palavras ": 1317,
+        "conju": 1318,
+        "as ou ": 1319,
+        "s ": 1320,
+        "a perto de Liechtenstein.\nRECEPCIONISTA: ": 1321,
+        "últi": 1322,
+        "cord": 1323,
+        "tir ": 1324,
+        "er informações ": 1325,
+        "os.\n\n": 1326,
+        ".\n\nO mo": 1327,
+        "o qu": 1328,
+        "estabelece ": 1329,
+        "elementos da ": 1330,
+        "ística ": 1331,
+        "uação ": 1332,
+        "1": 1333,
+        "ocê": 1334,
+        "sob": 1335,
+        ".\n\nExemplos:\n- A": 1336,
+        "tiv": 1337,
+        "do": 1338,
+        "pos": 1339,
+        "? ": 1340,
+        "mensag": 1341,
+        "ações, ": 1342,
+        "6. ": 1343,
+        "comparação ": 1344,
+        "P": 1345,
+        "3": 1346,
+        "ação: ": 1347,
+        "REFUG": 1348,
+        "REC": 1349,
+        "ocab": 1350,
+        "ão ": 1351,
+        "permit": 1352,
+        "amos ": 1353,
+        "prin": 1354,
+        "ônim": 1355,
+        "os.\n\nEl": 1356,
+        "ingu": 1357,
+        "ten": 1358,
+        "ha ": 1359,
+        "sei ": 1360,
+        "conjunto de ": 1361,
+        "conjugação: ": 1362,
+        "or": 1363,
+        "recursos ": 1364,
+        "son": 1365,
+        "frases ": 1366,
+        "pess": 1367,
+        "pessoas do discur": 1368,
+        "palavras ": 1369,
+        "?": 1370,
+        "ai": 1371,
+        "V": 1372,
+        "til": 1373,
+        "cer": 1374,
+        "Brasi": 1375,
+        "EN": 1376,
+        "o de um ": 1377,
+        "por diferentes ": 1378,
+        "estud": 1379,
+        "lu": 1380,
+        "acompanh": 1381,
+        "a é uma ": 1382,
+        "a perto de Liechtenstein": 1383,
+        "TERAP": 1384,
+        "encontr": 1385,
+        "ações ": 1386,
+        "ci": 1387,
+        "a é ": 1388,
+        ".\n\nA comunicação ": 1389,
+        "ma ": 1390,
+        "íst": 1391,
+        ".\n- A ": 1392,
+        "War": 1393,
+        "ados ": 1394,
+        "entos ": 1395,
+        "process": 1396,
+        "e.\n\nA ": 1397,
+        "acento ": 1398,
+        "da comunicação": 1399,
+        "A": 1400,
+        "a\n\nA língua portugu": 1401,
+        "última sílaba é a mais forte.\n\nExemplos: ": 1402,
+        "so": 1403,
+        "organiz": 1404,
+        "centro de ": 1405,
+        "al, ": 1406,
+        "podem ser classi": 1407,
+        "Menin": 1408,
+        "par": 1409,
+        "Preposi": 1410,
+        "as do ": 1411,
+        "H": 1412,
+        "ém ": 1413,
+        "relação de ": 1414,
+        "ada em ": 1415,
+        "gênero e ": 1416,
+        ". Exemplo: Eu ": 1417,
+        "er, ": 1418,
+        "S": 1419,
+        "prof": 1420,
+        "tura ": 1421,
+        "uv": 1422,
+        "utilizadas ": 1423,
+        ". ": 1424,
+        "duz": 1425,
+        "ret": 1426,
+        "interpret": 1427,
+        ".\n- ": 1428,
+        "C": 1429,
+        "og": 1430,
+        "am seres ou ": 1431,
+        "ais: ": 1432,
+        "entr": 1433,
+        "amente ": 1434,
+        "ar, ": 1435,
+        "ação, m": 1436,
+        "compreensível": 1437,
+        "ção apresenta ": 1438,
+        "9. ": 1439,
+        ". A": 1440,
+        "significad": 1441,
+        "realm": 1442,
+        "ão": 1443,
+        "REF": 1444,
+        "preci": 1445,
+        "os representam ": 1446,
+        "pel": 1447,
+        "Um ": 1448,
+        "pronúncia e ": 1449,
+        "L": 1450,
+        "a.\n- Os ": 1451,
+        "difer": 1452,
+        "i ": 1453
+    },
+    "merges": [
+        [
+            "s",
+            " "
+        ],
+        [
+            "e",
+            " "
+        ],
+        [
+            "o",
+            " "
+        ],
+        [
+            "a",
+            " "
+        ],
+        [
+            "n",
+            "t"
+        ],
+        [
+            ".",
+            "\n"
+        ],
+        [
+            ",",
+            " "
+        ],
+        [
+            "e",
+            "s"
+        ],
+        [
+            ".\n",
+            "\n"
+        ],
+        [
+            "e",
+            "r"
+        ],
+        [
+            "c",
+            "o"
+        ],
+        [
+            "e",
+            "m"
+        ],
+        [
+            "a",
+            "r"
+        ],
+        [
+            "e",
+            "nt"
+        ],
+        [
+            "o",
+            "s "
+        ],
+        [
+            "i",
+            "n"
+        ],
+        [
+            "a",
+            "s "
+        ],
+        [
+            "a",
+            "l"
+        ],
+        [
+            "ã",
+            "o "
+        ],
+        [
+            "a",
+            "ç"
+        ],
+        [
+            "a",
+            "d"
+        ],
+        [
+            "o",
+            "r"
+        ],
+        [
+            "d",
+            "e "
+        ],
+        [
+            "p",
+            "r"
+        ],
+        [
+            "o",
+            "s"
+        ],
+        [
+            "i",
+            "c"
+        ],
+        [
+            ":",
+            " "
+        ],
+        [
+            "e",
+            "n"
+        ],
+        [
+            "e",
+            "l"
+        ],
+        [
+            "-",
+            " "
+        ],
+        [
+            "e",
+            "s "
+        ],
+        [
+            "a",
+            "s"
+        ],
+        [
+            "u",
+            "m"
+        ],
+        [
+            "t",
+            "i"
+        ],
+        [
+            "q",
+            "u"
+        ],
+        [
+            "a",
+            "m"
+        ],
+        [
+            "u",
+            " "
+        ],
+        [
+            "em",
+            " "
+        ],
+        [
+            "p",
+            "l"
+        ],
+        [
+            "a",
+            "n"
+        ],
+        [
+            "aç",
+            "ão "
+        ],
+        [
+            ".\n",
+            "- "
+        ],
+        [
+            "co",
+            "m"
+        ],
+        [
+            "c",
+            "i"
+        ],
+        [
+            ".\n\n",
+            "A"
+        ],
+        [
+            "e",
+            "x"
+        ],
+        [
+            "s",
+            "t"
+        ],
+        [
+            "o",
+            "n"
+        ],
+        [
+            ".",
+            " "
+        ],
+        [
+            "E",
+            "x"
+        ],
+        [
+            "ar",
+            " "
+        ],
+        [
+            "a",
+            "v"
+        ],
+        [
+            "g",
+            "u"
+        ],
+        [
+            "em",
+            "pl"
+        ],
+        [
+            "es",
+            "s"
+        ],
+        [
+            "i",
+            "d"
+        ],
+        [
+            "Ex",
+            "empl"
+        ],
+        [
+            "e",
+            "i"
+        ],
+        [
+            "o",
+            "u "
+        ],
+        [
+            "p",
+            "ar"
+        ],
+        [
+            "al",
+            "av"
+        ],
+        [
+            "alav",
+            "r"
+        ],
+        [
+            "r",
+            "e"
+        ],
+        [
+            "a",
+            "i"
+        ],
+        [
+            "um",
+            "a "
+        ],
+        [
+            "d",
+            "i"
+        ],
+        [
+            "p",
+            "alavr"
+        ],
+        [
+            "t",
+            "u"
+        ],
+        [
+            "a",
+            "nt"
+        ],
+        [
+            "co",
+            "n"
+        ],
+        [
+            "õ",
+            "es "
+        ],
+        [
+            ".\n\nA",
+            " "
+        ],
+        [
+            "i",
+            "z"
+        ],
+        [
+            ".\n\n",
+            "Exempl"
+        ],
+        [
+            "d",
+            "o "
+        ],
+        [
+            "ã",
+            "o"
+        ],
+        [
+            "d",
+            "e"
+        ],
+        [
+            "p",
+            "o"
+        ],
+        [
+            "O",
+            " "
+        ],
+        [
+            "é",
+            " "
+        ],
+        [
+            "co",
+            "nt"
+        ],
+        [
+            "u",
+            "n"
+        ],
+        [
+            "r",
+            "i"
+        ],
+        [
+            "es",
+            "t"
+        ],
+        [
+            "al",
+            " "
+        ],
+        [
+            "t",
+            "er"
+        ],
+        [
+            "d",
+            "a "
+        ],
+        [
+            "qu",
+            "e "
+        ],
+        [
+            "s",
+            "i"
+        ],
+        [
+            "s",
+            "u"
+        ],
+        [
+            "a",
+            "b"
+        ],
+        [
+            "palavr",
+            "as "
+        ],
+        [
+            "pr",
+            "es"
+        ],
+        [
+            "\n",
+            "\n"
+        ],
+        [
+            "t",
+            "o "
+        ],
+        [
+            "f",
+            "or"
+        ],
+        [
+            "aç",
+            "ões "
+        ],
+        [
+            "pres",
+            "ent"
+        ],
+        [
+            "v",
+            "er"
+        ],
+        [
+            "o",
+            "m"
+        ],
+        [
+            "pr",
+            "e"
+        ],
+        [
+            "e",
+            "c"
+        ],
+        [
+            "f",
+            "ic"
+        ],
+        [
+            "#",
+            " "
+        ],
+        [
+            "a",
+            ", "
+        ],
+        [
+            "ai",
+            "s "
+        ],
+        [
+            "ti",
+            "l"
+        ],
+        [
+            "am",
+            " "
+        ],
+        [
+            "i",
+            "v"
+        ],
+        [
+            "e",
+            ", "
+        ],
+        [
+            "p",
+            "or"
+        ],
+        [
+            "#",
+            "# "
+        ],
+        [
+            "u",
+            "til"
+        ],
+        [
+            "util",
+            "iz"
+        ],
+        [
+            "s",
+            "ão "
+        ],
+        [
+            ".\n\nExempl",
+            "os"
+        ],
+        [
+            "t",
+            "o"
+        ],
+        [
+            "i",
+            "m"
+        ],
+        [
+            ".\n\n",
+            "## "
+        ],
+        [
+            "par",
+            "a "
+        ],
+        [
+            "t",
+            "r"
+        ],
+        [
+            "for",
+            "m"
+        ],
+        [
+            "a",
+            "g"
+        ],
+        [
+            "o ",
+            "de "
+        ],
+        [
+            "aç",
+            "ão"
+        ],
+        [
+            "d",
+            "ic"
+        ],
+        [
+            "i",
+            "nt"
+        ],
+        [
+            "ent",
+            "e "
+        ],
+        [
+            "p",
+            "os"
+        ],
+        [
+            "s",
+            "o"
+        ],
+        [
+            "pr",
+            "ess"
+        ],
+        [
+            "R",
+            "E"
+        ],
+        [
+            "o",
+            "c"
+        ],
+        [
+            "O",
+            "s "
+        ],
+        [
+            "\n",
+            "- "
+        ],
+        [
+            "ti",
+            "v"
+        ],
+        [
+            "ver",
+            "b"
+        ],
+        [
+            "a",
+            "t"
+        ],
+        [
+            "m",
+            "in"
+        ],
+        [
+            ".\n\n",
+            "O "
+        ],
+        [
+            "ex",
+            "press"
+        ],
+        [
+            ":",
+            "\n- "
+        ],
+        [
+            "o",
+            ": "
+        ],
+        [
+            "er",
+            " "
+        ],
+        [
+            "id",
+            "ad"
+        ],
+        [
+            "ad",
+            "as "
+        ],
+        [
+            "ad",
+            "os "
+        ],
+        [
+            "in",
+            "dic"
+        ],
+        [
+            "a",
+            "c"
+        ],
+        [
+            "a",
+            "present"
+        ],
+        [
+            "r",
+            "el"
+        ],
+        [
+            "p",
+            "er"
+        ],
+        [
+            "m",
+            "a "
+        ],
+        [
+            "um",
+            " "
+        ],
+        [
+            "n",
+            "ci"
+        ],
+        [
+            "os",
+            ", "
+        ],
+        [
+            "in",
+            "gu"
+        ],
+        [
+            "es",
+            ", "
+        ],
+        [
+            "en",
+            "s"
+        ],
+        [
+            "ar",
+            "i"
+        ],
+        [
+            "com",
+            "un"
+        ],
+        [
+            "f",
+            "er"
+        ],
+        [
+            "a ",
+            "e "
+        ],
+        [
+            "ç",
+            "ão "
+        ],
+        [
+            "ter",
+            "min"
+        ],
+        [
+            "b",
+            "i"
+        ],
+        [
+            ".\n\nExemplos",
+            ":\n- "
+        ],
+        [
+            "b",
+            "st"
+        ],
+        [
+            "bst",
+            "ant"
+        ],
+        [
+            "bstant",
+            "iv"
+        ],
+        [
+            ".\n\n",
+            "Os "
+        ],
+        [
+            "o",
+            ".\n- "
+        ],
+        [
+            "A",
+            " "
+        ],
+        [
+            "ent",
+            "r"
+        ],
+        [
+            "j",
+            "u"
+        ],
+        [
+            "s",
+            "e"
+        ],
+        [
+            "ai",
+            "s"
+        ],
+        [
+            "r",
+            "as"
+        ],
+        [
+            "g",
+            "r"
+        ],
+        [
+            "ent",
+            "os "
+        ],
+        [
+            "o ",
+            "e "
+        ],
+        [
+            "C",
+            "I"
+        ],
+        [
+            "p",
+            "en"
+        ],
+        [
+            "in",
+            "form"
+        ],
+        [
+            "di",
+            "fer"
+        ],
+        [
+            "co",
+            "r"
+        ],
+        [
+            "são ",
+            "palavras "
+        ],
+        [
+            "i",
+            "fic"
+        ],
+        [
+            "T",
+            "A"
+        ],
+        [
+            "r",
+            "a "
+        ],
+        [
+            "f",
+            "i"
+        ],
+        [
+            "í",
+            "n"
+        ],
+        [
+            "ín",
+            "gu"
+        ],
+        [
+            "comun",
+            "ic"
+        ],
+        [
+            "t",
+            "ex"
+        ],
+        [
+            "a",
+            ".\n- "
+        ],
+        [
+            "j",
+            "e"
+        ],
+        [
+            "os ",
+            "de "
+        ],
+        [
+            "c",
+            "u"
+        ],
+        [
+            "cont",
+            "ex"
+        ],
+        [
+            "I",
+            "A"
+        ],
+        [
+            "c",
+            "h"
+        ],
+        [
+            "TA",
+            ": "
+        ],
+        [
+            "e",
+            "z"
+        ],
+        [
+            "d",
+            "o"
+        ],
+        [
+            "m",
+            "an"
+        ],
+        [
+            "as",
+            ", "
+        ],
+        [
+            "ent",
+            "e"
+        ],
+        [
+            "d",
+            "as "
+        ],
+        [
+            "difer",
+            "ent"
+        ],
+        [
+            "r",
+            "u"
+        ],
+        [
+            "po",
+            "de "
+        ],
+        [
+            "d",
+            "em "
+        ],
+        [
+            "p",
+            "ess"
+        ],
+        [
+            "pess",
+            "o"
+        ],
+        [
+            ". ",
+            "Exempl"
+        ],
+        [
+            "int",
+            "er"
+        ],
+        [
+            "é",
+            "r"
+        ],
+        [
+            "l",
+            "ingu"
+        ],
+        [
+            "i",
+            "t"
+        ],
+        [
+            "r",
+            " "
+        ],
+        [
+            "ad",
+            "o "
+        ],
+        [
+            "v",
+            "ari"
+        ],
+        [
+            "T",
+            "E"
+        ],
+        [
+            "i",
+            "s"
+        ],
+        [
+            "a ",
+            "é "
+        ],
+        [
+            "os ",
+            "e "
+        ],
+        [
+            "o",
+            "l"
+        ],
+        [
+            "l",
+            "i"
+        ],
+        [
+            "à",
+            " "
+        ],
+        [
+            "l",
+            "íngu"
+        ],
+        [
+            "m",
+            " "
+        ],
+        [
+            "E",
+            "l"
+        ],
+        [
+            "diferent",
+            "es "
+        ],
+        [
+            "s",
+            "ent"
+        ],
+        [
+            "inform",
+            "ações "
+        ],
+        [
+            ".\n\nA",
+            "s "
+        ],
+        [
+            "po",
+            "dem "
+        ],
+        [
+            "o",
+            "b"
+        ],
+        [
+            "õ",
+            "es"
+        ],
+        [
+            "m",
+            "o"
+        ],
+        [
+            "U",
+            "ma "
+        ],
+        [
+            "a",
+            "tiv"
+        ],
+        [
+            "v",
+            "ér"
+        ],
+        [
+            "vér",
+            "bi"
+        ],
+        [
+            "entr",
+            "e "
+        ],
+        [
+            ".\n\n## ",
+            "1"
+        ],
+        [
+            ".\n\nExempl",
+            "o: "
+        ],
+        [
+            "RE",
+            "F"
+        ],
+        [
+            "REF",
+            "U"
+        ],
+        [
+            "REFU",
+            "G"
+        ],
+        [
+            "REFUG",
+            "IA"
+        ],
+        [
+            "REFUGIA",
+            "D"
+        ],
+        [
+            "a",
+            "o "
+        ],
+        [
+            " ",
+            "e "
+        ],
+        [
+            "ei",
+            "ra "
+        ],
+        [
+            "ô",
+            "n"
+        ],
+        [
+            "ad",
+            "a "
+        ],
+        [
+            "l",
+            "ar"
+        ],
+        [
+            "r",
+            "o"
+        ],
+        [
+            "\n\n",
+            "A "
+        ],
+        [
+            "es",
+            "c"
+        ],
+        [
+            "el",
+            "em"
+        ],
+        [
+            "elem",
+            "entos "
+        ],
+        [
+            "or",
+            "g"
+        ],
+        [
+            "org",
+            "an"
+        ],
+        [
+            "organ",
+            "iz"
+        ],
+        [
+            "com",
+            "p"
+        ],
+        [
+            "con",
+            "ju"
+        ],
+        [
+            "de",
+            "termin"
+        ],
+        [
+            "í",
+            "st"
+        ],
+        [
+            "íst",
+            "ic"
+        ],
+        [
+            "si",
+            "g"
+        ],
+        [
+            "sig",
+            "n"
+        ],
+        [
+            "sign",
+            "ific"
+        ],
+        [
+            ".\n\nExemplos",
+            ": "
+        ],
+        [
+            "es",
+            "tu"
+        ],
+        [
+            "pre",
+            "t"
+        ],
+        [
+            "pos",
+            "i"
+        ],
+        [
+            "d",
+            "vérbi"
+        ],
+        [
+            "pr",
+            "o"
+        ],
+        [
+            "f",
+            "ras"
+        ],
+        [
+            "a",
+            "ci"
+        ],
+        [
+            "RE",
+            "C"
+        ],
+        [
+            "REC",
+            "E"
+        ],
+        [
+            "RECE",
+            "P"
+        ],
+        [
+            "RECEP",
+            "CI"
+        ],
+        [
+            "RECEPCI",
+            "O"
+        ],
+        [
+            "RECEPCIO",
+            "N"
+        ],
+        [
+            "RECEPCION",
+            "I"
+        ],
+        [
+            "RECEPCIONI",
+            "S"
+        ],
+        [
+            "REFUGIAD",
+            "O"
+        ],
+        [
+            "REFUGIADO",
+            ": "
+        ],
+        [
+            "com",
+            " "
+        ],
+        [
+            "am",
+            "ente "
+        ],
+        [
+            "c",
+            "ar"
+        ],
+        [
+            "t",
+            "e "
+        ],
+        [
+            "o",
+            ", "
+        ],
+        [
+            "est",
+            "á"
+        ],
+        [
+            "está",
+            " "
+        ],
+        [
+            "tu",
+            "gu"
+        ],
+        [
+            "i",
+            "g"
+        ],
+        [
+            "as ",
+            "e "
+        ],
+        [
+            "a",
+            "cont"
+        ],
+        [
+            "re",
+            "present"
+        ],
+        [
+            "ê",
+            "nci"
+        ],
+        [
+            "S",
+            "u"
+        ],
+        [
+            "bstantiv",
+            "os "
+        ],
+        [
+            "ob",
+            "je"
+        ],
+        [
+            "de",
+            "pen"
+        ],
+        [
+            "são palavras ",
+            "que "
+        ],
+        [
+            "en",
+            "in"
+        ],
+        [
+            "estu",
+            "d"
+        ],
+        [
+            "C",
+            "on"
+        ],
+        [
+            "ag",
+            "em "
+        ],
+        [
+            "apresent",
+            "a "
+        ],
+        [
+            "E",
+            "N"
+        ],
+        [
+            "a ",
+            "de "
+        ],
+        [
+            "e",
+            "g"
+        ],
+        [
+            "á",
+            "ri"
+        ],
+        [
+            "RECEPCIONIS",
+            "TA: "
+        ],
+        [
+            "n",
+            "ão "
+        ],
+        [
+            "e",
+            "u "
+        ],
+        [
+            "en",
+            "do "
+        ],
+        [
+            "cont",
+            "r"
+        ],
+        [
+            "d",
+            "es"
+        ],
+        [
+            "el",
+            "e "
+        ],
+        [
+            "l",
+            "u"
+        ],
+        [
+            "t",
+            "ant"
+        ],
+        [
+            "a",
+            "z"
+        ],
+        [
+            "al",
+            "g"
+        ],
+        [
+            "an",
+            "s"
+        ],
+        [
+            "v",
+            "el"
+        ],
+        [
+            "an",
+            "do "
+        ],
+        [
+            "t",
+            "ar "
+        ],
+        [
+            "d",
+            "u"
+        ],
+        [
+            "id",
+            "ei"
+        ],
+        [
+            "e ",
+            "con"
+        ],
+        [
+            "e",
+            "ci"
+        ],
+        [
+            "o",
+            "u"
+        ],
+        [
+            "po",
+            "nt"
+        ],
+        [
+            "to ",
+            "e "
+        ],
+        [
+            "as",
+            ": "
+        ],
+        [
+            "pr",
+            "on"
+        ],
+        [
+            "f",
+            "in"
+        ],
+        [
+            "os ",
+            "ou "
+        ],
+        [
+            ".\n\nA",
+            "dvérbi"
+        ],
+        [
+            ".\n\nAdvérbi",
+            "os de "
+        ],
+        [
+            "est",
+            "ab"
+        ],
+        [
+            "estab",
+            "el"
+        ],
+        [
+            "estabel",
+            "ec"
+        ],
+        [
+            "a",
+            ".\n\nExemplo: "
+        ],
+        [
+            "inter",
+            "pret"
+        ],
+        [
+            "lingu",
+            "agem "
+        ],
+        [
+            "oc",
+            "ê"
+        ],
+        [
+            "ocê",
+            " "
+        ],
+        [
+            "a",
+            "u"
+        ],
+        [
+            "?",
+            "\n"
+        ],
+        [
+            "d",
+            "ad"
+        ],
+        [
+            "ei",
+            " "
+        ],
+        [
+            "i",
+            " "
+        ],
+        [
+            "ão",
+            ", "
+        ],
+        [
+            "n",
+            "a "
+        ],
+        [
+            "i",
+            "st"
+        ],
+        [
+            "man",
+            "eira "
+        ],
+        [
+            "tr",
+            "ans"
+        ],
+        [
+            "b",
+            "u"
+        ],
+        [
+            "l",
+            "e"
+        ],
+        [
+            "em",
+            ", "
+        ],
+        [
+            "s",
+            "er"
+        ],
+        [
+            "c",
+            "as"
+        ],
+        [
+            "el",
+            "h"
+        ],
+        [
+            "P",
+            "or"
+        ],
+        [
+            "u",
+            "l"
+        ],
+        [
+            "por",
+            " "
+        ],
+        [
+            "comunic",
+            "ação "
+        ],
+        [
+            "acont",
+            "ec"
+        ],
+        [
+            ".\n\n## ",
+            "2"
+        ],
+        [
+            "s",
+            "er "
+        ],
+        [
+            "s",
+            "í"
+        ],
+        [
+            "sí",
+            "l"
+        ],
+        [
+            "síl",
+            "ab"
+        ],
+        [
+            "an",
+            "h"
+        ],
+        [
+            "de ",
+            "uma "
+        ],
+        [
+            "ístic",
+            "as "
+        ],
+        [
+            "ados ",
+            "em "
+        ],
+        [
+            "os",
+            "\n\n"
+        ],
+        [
+            "Su",
+            "bstantivos "
+        ],
+        [
+            "su",
+            "bstantiv"
+        ],
+        [
+            "os",
+            ": "
+        ],
+        [
+            "u",
+            "t"
+        ],
+        [
+            "ut",
+            "ad"
+        ],
+        [
+            "utad",
+            "or"
+        ],
+        [
+            "es",
+            "p"
+        ],
+        [
+            "depen",
+            "d"
+        ],
+        [
+            "int",
+            "el"
+        ],
+        [
+            "intel",
+            "ig"
+        ],
+        [
+            "os ",
+            "são palavras que "
+        ],
+        [
+            "b",
+            "r"
+        ],
+        [
+            "U",
+            "m "
+        ],
+        [
+            "si",
+            "tu"
+        ],
+        [
+            "õ",
+            "es, "
+        ],
+        [
+            "indic",
+            "am "
+        ],
+        [
+            ". Exempl",
+            "o: "
+        ],
+        [
+            "ar ",
+            "uma "
+        ],
+        [
+            "st",
+            "ru"
+        ],
+        [
+            "om",
+            "es "
+        ],
+        [
+            "rel",
+            "ação "
+        ],
+        [
+            "posi",
+            "ção "
+        ],
+        [
+            "rel",
+            "ações "
+        ],
+        [
+            "t",
+            "ic"
+        ],
+        [
+            "j",
+            "ei"
+        ],
+        [
+            "sent",
+            "id"
+        ],
+        [
+            "aci",
+            "on"
+        ],
+        [
+            "interpret",
+            "ação "
+        ],
+        [
+            "ôn",
+            "im"
+        ],
+        [
+            "palavr",
+            "a "
+        ],
+        [
+            "comunic",
+            "ação"
+        ],
+        [
+            "com",
+            "pre"
+        ],
+        [
+            ".\n\nA ",
+            "linguagem "
+        ],
+        [
+            "ch",
+            "eg"
+        ],
+        [
+            "s",
+            "e "
+        ],
+        [
+            "Q",
+            "u"
+        ],
+        [
+            "n",
+            "om"
+        ],
+        [
+            "n",
+            "o "
+        ],
+        [
+            ".\n",
+            "REFUGIADO: "
+        ],
+        [
+            "t",
+            "e"
+        ],
+        [
+            "lu",
+            "g"
+        ],
+        [
+            "m",
+            "u"
+        ],
+        [
+            "f",
+            "az"
+        ],
+        [
+            "idad",
+            "e"
+        ],
+        [
+            "c",
+            "e"
+        ],
+        [
+            "de",
+            "v"
+        ],
+        [
+            "di",
+            "s"
+        ],
+        [
+            "p",
+            "el"
+        ],
+        [
+            "TE",
+            "R"
+        ],
+        [
+            "TER",
+            "A"
+        ],
+        [
+            "TERA",
+            "P"
+        ],
+        [
+            "TERAP",
+            "E"
+        ],
+        [
+            "TERAPE",
+            "U"
+        ],
+        [
+            "P",
+            "A"
+        ],
+        [
+            "PA",
+            "CI"
+        ],
+        [
+            "PACI",
+            "EN"
+        ],
+        [
+            "PACIEN",
+            "TE"
+        ],
+        [
+            "C",
+            "om"
+        ],
+        [
+            "E",
+            "u "
+        ],
+        [
+            "b",
+            "ol"
+        ],
+        [
+            "língu",
+            "a "
+        ],
+        [
+            "por",
+            "tugu"
+        ],
+        [
+            "f",
+            "al"
+        ],
+        [
+            "a",
+            "í"
+        ],
+        [
+            "ent",
+            "es"
+        ],
+        [
+            "eci",
+            "m"
+        ],
+        [
+            "esc",
+            "ri"
+        ],
+        [
+            "ou",
+            "tr"
+        ],
+        [
+            ". ",
+            "A"
+        ],
+        [
+            "o",
+            "g"
+        ],
+        [
+            "am",
+            "ent"
+        ],
+        [
+            "conju",
+            "nt"
+        ],
+        [
+            "indic",
+            "ar "
+        ],
+        [
+            "car",
+            "ac"
+        ],
+        [
+            "carac",
+            "ter"
+        ],
+        [
+            "utiliz",
+            "adas "
+        ],
+        [
+            "obje",
+            "t"
+        ],
+        [
+            "comp",
+            "utador"
+        ],
+        [
+            "f",
+            "el"
+        ],
+        [
+            ".\n\n",
+            "Substantivos "
+        ],
+        [
+            ". Exempl",
+            "os: "
+        ],
+        [
+            "ais ",
+            "ou "
+        ],
+        [
+            "ê",
+            "n"
+        ],
+        [
+            "ente",
+            ".\n- "
+        ],
+        [
+            "com",
+            "pl"
+        ],
+        [
+            "ad",
+            "a"
+        ],
+        [
+            "cor",
+            "d"
+        ],
+        [
+            "t",
+            "em"
+        ],
+        [
+            "ação",
+            ": "
+        ],
+        [
+            "indic",
+            "a "
+        ],
+        [
+            "as ",
+            "de "
+        ],
+        [
+            ".\n\nOs ",
+            "pron"
+        ],
+        [
+            ".\n\nOs pron",
+            "omes "
+        ],
+        [
+            "cu",
+            "r"
+        ],
+        [
+            "â",
+            "nci"
+        ],
+        [
+            "ç",
+            "ões "
+        ],
+        [
+            "a ",
+            "m"
+        ],
+        [
+            "j",
+            "un"
+        ],
+        [
+            "qu",
+            "e"
+        ],
+        [
+            "contex",
+            "to"
+        ],
+        [
+            "su",
+            "jei"
+        ],
+        [
+            "c",
+            "lar"
+        ],
+        [
+            "rel",
+            "acion"
+        ],
+        [
+            "express",
+            "ões "
+        ],
+        [
+            "cu",
+            "j"
+        ],
+        [
+            "ti",
+            "r "
+        ],
+        [
+            "í",
+            "ci"
+        ],
+        [
+            "utiliz",
+            "a "
+        ],
+        [
+            " ",
+            "U"
+        ],
+        [
+            " U",
+            "M"
+        ],
+        [
+            "a",
+            ". "
+        ],
+        [
+            "com",
+            "o "
+        ],
+        [
+            "entr",
+            "o de "
+        ],
+        [
+            "a",
+            "ju"
+        ],
+        [
+            "a ",
+            "per"
+        ],
+        [
+            "t",
+            "en"
+        ],
+        [
+            ".\n",
+            "RECEPCIONISTA: "
+        ],
+        [
+            "t",
+            "a "
+        ],
+        [
+            "as ",
+            "que "
+        ],
+        [
+            "se",
+            "u "
+        ],
+        [
+            "os",
+            "s"
+        ],
+        [
+            "en",
+            "contr"
+        ],
+        [
+            "si",
+            "st"
+        ],
+        [
+            "sist",
+            "em"
+        ],
+        [
+            "ad",
+            "o"
+        ],
+        [
+            ". ",
+            "E"
+        ],
+        [
+            "ú",
+            "l"
+        ],
+        [
+            "úl",
+            "ti"
+        ],
+        [
+            "últi",
+            "ma "
+        ],
+        [
+            "v",
+            "ez"
+        ],
+        [
+            "h",
+            "a "
+        ],
+        [
+            "ver",
+            "s"
+        ],
+        [
+            "n",
+            "a"
+        ],
+        [
+            "qu",
+            "ele "
+        ],
+        [
+            "i",
+            "r"
+        ],
+        [
+            "al",
+            "m"
+        ],
+        [
+            "at",
+            "é "
+        ],
+        [
+            "l",
+            "á"
+        ],
+        [
+            "í",
+            "vel"
+        ],
+        [
+            "h",
+            "or"
+        ],
+        [
+            "as ",
+            "ou "
+        ],
+        [
+            "TERAPEU",
+            "TA: "
+        ],
+        [
+            "PACIENTE",
+            ": "
+        ],
+        [
+            "i",
+            "r "
+        ],
+        [
+            "c",
+            "er"
+        ],
+        [
+            "a",
+            "\n\nA "
+        ],
+        [
+            "pos",
+            "su"
+        ],
+        [
+            "m",
+            "i"
+        ],
+        [
+            "ri",
+            "bu"
+        ],
+        [
+            "d",
+            "os "
+        ],
+        [
+            "ê",
+            "s "
+        ],
+        [
+            "al",
+            ", "
+        ],
+        [
+            "qu",
+            "e, "
+        ],
+        [
+            "V",
+            "er"
+        ],
+        [
+            "s",
+            "on"
+        ],
+        [
+            "m",
+            "it"
+        ],
+        [
+            "im",
+            "ent"
+        ],
+        [
+            "escri",
+            "t"
+        ],
+        [
+            "ação ",
+            "e "
+        ],
+        [
+            "le",
+            "tr"
+        ],
+        [
+            "tex",
+            "tu"
+        ],
+        [
+            "ab",
+            "e"
+        ],
+        [
+            "gr",
+            "a"
+        ],
+        [
+            "represent",
+            "am "
+        ],
+        [
+            "re",
+            "t"
+        ],
+        [
+            "caracter",
+            "ísticas "
+        ],
+        [
+            "ac",
+            "ent"
+        ],
+        [
+            "lug",
+            "ar"
+        ],
+        [
+            "ei",
+            "t"
+        ],
+        [
+            "s",
+            "id"
+        ],
+        [
+            "sid",
+            "er"
+        ],
+        [
+            "al",
+            "idad"
+        ],
+        [
+            "n",
+            "ú"
+        ],
+        [
+            "nú",
+            "m"
+        ],
+        [
+            "núm",
+            "er"
+        ],
+        [
+            "ti",
+            "g"
+        ],
+        [
+            "s ",
+            "e "
+        ],
+        [
+            "A",
+            "s "
+        ],
+        [
+            "je",
+            "tiv"
+        ],
+        [
+            "ç",
+            "ões"
+        ],
+        [
+            "con",
+            "cord"
+        ],
+        [
+            "M",
+            "enin"
+        ],
+        [
+            "aç",
+            "ões, "
+        ],
+        [
+            "cor",
+            "r"
+        ],
+        [
+            "verb",
+            "os "
+        ],
+        [
+            "conju",
+            "g"
+        ],
+        [
+            "verb",
+            "ais "
+        ],
+        [
+            "uma ",
+            "ação "
+        ],
+        [
+            ". Exemplo: ",
+            "Eu "
+        ],
+        [
+            "express",
+            "a "
+        ],
+        [
+            "i",
+            "p"
+        ],
+        [
+            "E",
+            "st"
+        ],
+        [
+            ".\n- ",
+            "El"
+        ],
+        [
+            "é",
+            "m"
+        ],
+        [
+            "a",
+            "p"
+        ],
+        [
+            "d",
+            "er"
+        ],
+        [
+            "so",
+            "br"
+        ],
+        [
+            "sobr",
+            "e "
+        ],
+        [
+            "con",
+            "ec"
+        ],
+        [
+            "s",
+            "em"
+        ],
+        [
+            "sem",
+            "elh"
+        ],
+        [
+            "por",
+            "tant"
+        ],
+        [
+            "or",
+            "ação "
+        ],
+        [
+            "ais",
+            ": "
+        ],
+        [
+            ".\n\n",
+            "Uma "
+        ],
+        [
+            "m",
+            "ens"
+        ],
+        [
+            "a ",
+            "par"
+        ],
+        [
+            "ent",
+            "a "
+        ],
+        [
+            "o de ",
+            "uma "
+        ],
+        [
+            "m",
+            "enin"
+        ],
+        [
+            "pro",
+            "f"
+        ],
+        [
+            "prof",
+            "ess"
+        ],
+        [
+            "profess",
+            "or"
+        ],
+        [
+            ".\n\nO ",
+            "pont"
+        ],
+        [
+            "sentid",
+            "o "
+        ],
+        [
+            "x",
+            "í"
+        ],
+        [
+            "xí",
+            "t"
+        ],
+        [
+            "xít",
+            "on"
+        ],
+        [
+            "xíton",
+            "as "
+        ],
+        [
+            "a",
+            ".\n\nA "
+        ],
+        [
+            "fi",
+            "x"
+        ],
+        [
+            "contex",
+            "to "
+        ],
+        [
+            "tex",
+            "to "
+        ],
+        [
+            "da ",
+            "comunicação"
+        ],
+        [
+            ".\n\nA ",
+            "vari"
+        ],
+        [
+            ".\n\nA vari",
+            "ação "
+        ],
+        [
+            " UM",
+            " "
+        ],
+        [
+            "i",
+            ", "
+        ],
+        [
+            "l",
+            "ic"
+        ],
+        [
+            "en",
+            "ç"
+        ],
+        [
+            "c",
+            "entro de "
+        ],
+        [
+            "centro de ",
+            "aju"
+        ],
+        [
+            "centro de aju",
+            "da "
+        ],
+        [
+            "e",
+            "in"
+        ],
+        [
+            "V",
+            "ocê "
+        ],
+        [
+            "N",
+            "a "
+        ],
+        [
+            "on",
+            "de "
+        ],
+        [
+            "p",
+            "ai"
+        ],
+        [
+            "al ",
+            "é "
+        ],
+        [
+            "?",
+            " "
+        ],
+        [
+            "s",
+            "s"
+        ],
+        [
+            "to",
+            ", "
+        ],
+        [
+            "pr",
+            "oc"
+        ],
+        [
+            ".",
+            "."
+        ],
+        [
+            "vez",
+            " "
+        ],
+        [
+            "o ",
+            "qu"
+        ],
+        [
+            "faz",
+            "er "
+        ],
+        [
+            "v",
+            "ocê "
+        ],
+        [
+            "re",
+            "ce"
+        ],
+        [
+            "en",
+            "v"
+        ],
+        [
+            "a ",
+            "cheg"
+        ],
+        [
+            "a ",
+            "alg"
+        ],
+        [
+            "mu",
+            "i"
+        ],
+        [
+            "an",
+            "d"
+        ],
+        [
+            "ri",
+            "g"
+        ],
+        [
+            "ais",
+            ", "
+        ],
+        [
+            ".\n",
+            "PACIENTE: "
+        ],
+        [
+            "pre",
+            "ci"
+        ],
+        [
+            "preci",
+            "s"
+        ],
+        [
+            "b",
+            "on"
+        ],
+        [
+            "bon",
+            "it"
+        ],
+        [
+            "o ",
+            "que "
+        ],
+        [
+            "m",
+            "e"
+        ],
+        [
+            "u",
+            "s "
+        ],
+        [
+            "am",
+            "os "
+        ],
+        [
+            "as",
+            "si"
+        ],
+        [
+            "e ",
+            "e "
+        ],
+        [
+            "Por",
+            "tugu"
+        ],
+        [
+            "ic",
+            "a "
+        ],
+        [
+            "possu",
+            "i "
+        ],
+        [
+            "ant",
+            "es "
+        ],
+        [
+            "p",
+            "aí"
+        ],
+        [
+            "paí",
+            "s"
+        ],
+        [
+            "portugu",
+            "ês "
+        ],
+        [
+            "l",
+            ", "
+        ],
+        [
+            "de",
+            ", "
+        ],
+        [
+            "P",
+            "r"
+        ],
+        [
+            "e",
+            ".\n\nA "
+        ],
+        [
+            "palavr",
+            "as, "
+        ],
+        [
+            "re",
+            "gr"
+        ],
+        [
+            "tu",
+            "r"
+        ],
+        [
+            "sent",
+            "iment"
+        ],
+        [
+            "sentiment",
+            "os, "
+        ],
+        [
+            "h",
+            "ecim"
+        ],
+        [
+            "outr",
+            "os "
+        ],
+        [
+            "elementos ",
+            "da "
+        ],
+        [
+            "organiz",
+            "ação "
+        ],
+        [
+            "f",
+            "abe"
+        ],
+        [
+            "podem ",
+            "ser "
+        ],
+        [
+            "c",
+            "l"
+        ],
+        [
+            "v",
+            "og"
+        ],
+        [
+            "vog",
+            "ais "
+        ],
+        [
+            "ant",
+            "es"
+        ],
+        [
+            "f",
+            "un"
+        ],
+        [
+            ".\n\nAs ",
+            "con"
+        ],
+        [
+            "as ",
+            "do "
+        ],
+        [
+            "a",
+            "comp"
+        ],
+        [
+            "acomp",
+            "anh"
+        ],
+        [
+            "conjunt",
+            "o de "
+        ],
+        [
+            "gr",
+            "á"
+        ],
+        [
+            "fi",
+            "co"
+        ],
+        [
+            "utiliz",
+            "ados "
+        ],
+        [
+            "utilizados ",
+            "para "
+        ],
+        [
+            "palavr",
+            "as"
+        ],
+        [
+            "ci",
+            "p"
+        ],
+        [
+            "acent",
+            "o "
+        ],
+        [
+            "do",
+            ", "
+        ],
+        [
+            "ci",
+            "r"
+        ],
+        [
+            ".\n\nExemplos:\n- ",
+            "C"
+        ],
+        [
+            "ó",
+            "ri"
+        ],
+        [
+            "3",
+            ". "
+        ],
+        [
+            "pesso",
+            "a, "
+        ],
+        [
+            "id",
+            "ent"
+        ],
+        [
+            "ident",
+            "ific"
+        ],
+        [
+            "ser",
+            "es "
+        ],
+        [
+            "seres ",
+            "ou "
+        ],
+        [
+            "al ",
+            "e "
+        ],
+        [
+            "g",
+            "er"
+        ],
+        [
+            "os ",
+            "representam "
+        ],
+        [
+            "re",
+            "ais ou "
+        ],
+        [
+            "aç",
+            "ões"
+        ],
+        [
+            "t",
+            "am"
+        ],
+        [
+            "tam",
+            "b"
+        ],
+        [
+            "é",
+            "m "
+        ],
+        [
+            "apresent",
+            "ar "
+        ],
+        [
+            "g",
+            "ên"
+        ],
+        [
+            "gên",
+            "er"
+        ],
+        [
+            "os\n\n",
+            "A"
+        ],
+        [
+            "os ",
+            "substantiv"
+        ],
+        [
+            "de",
+            "fin"
+        ],
+        [
+            "defin",
+            "id"
+        ],
+        [
+            "definid",
+            "os "
+        ],
+        [
+            "s",
+            "ão"
+        ],
+        [
+            "são",
+            ": "
+        ],
+        [
+            ".\n\nExemplos:\n- ",
+            "O "
+        ],
+        [
+            "computador",
+            " "
+        ],
+        [
+            "ad",
+            "o.\n- "
+        ],
+        [
+            "an",
+            "ç"
+        ],
+        [
+            "c",
+            "ac"
+        ],
+        [
+            "cac",
+            "hor"
+        ],
+        [
+            "os",
+            ".\n\n"
+        ],
+        [
+            "podem ",
+            "indicar "
+        ],
+        [
+            "f",
+            "eit"
+        ],
+        [
+            "intelig",
+            "ente.\n- "
+        ],
+        [
+            "situ",
+            "ação "
+        ],
+        [
+            "vari",
+            "ar "
+        ],
+        [
+            "o",
+            ":\n- "
+        ],
+        [
+            "Ver",
+            "b"
+        ],
+        [
+            "a ",
+            "ou "
+        ],
+        [
+            "conjug",
+            "ação: "
+        ],
+        [
+            "conjugação: ",
+            "verbos "
+        ],
+        [
+            "conjugação: verbos ",
+            "termin"
+        ],
+        [
+            "conjugação: verbos termin",
+            "ados em "
+        ],
+        [
+            "conjugação: verbos terminados em ",
+            "-"
+        ],
+        [
+            ".\n- ",
+            "T"
+        ],
+        [
+            ".\n\nExemplos:\n- ",
+            "A"
+        ],
+        [
+            "indica ",
+            "uma ação "
+        ],
+        [
+            "as",
+            "s"
+        ],
+        [
+            "o",
+            "nt"
+        ],
+        [
+            "am",
+            "anh"
+        ],
+        [
+            "amanh",
+            "ã"
+        ],
+        [
+            "r",
+            "as de "
+        ],
+        [
+            ".\n\nO ",
+            "mo"
+        ],
+        [
+            ".\n\nO mo",
+            "do "
+        ],
+        [
+            "o ",
+            "expressa "
+        ],
+        [
+            "tr",
+            "ab"
+        ],
+        [
+            "trab",
+            "al"
+        ],
+        [
+            "trabal",
+            "h"
+        ],
+        [
+            "su",
+            "b"
+        ],
+        [
+            "pos",
+            "si"
+        ],
+        [
+            "or",
+            "d"
+        ],
+        [
+            "s",
+            "ti"
+        ],
+        [
+            "ó",
+            "s"
+        ],
+        [
+            "ess",
+            "iv"
+        ],
+        [
+            "qu",
+            "ant"
+        ],
+        [
+            "ém",
+            ", "
+        ],
+        [
+            "di",
+            "fic"
+        ],
+        [
+            "l",
+            "on"
+        ],
+        [
+            "lon",
+            "g"
+        ],
+        [
+            "amente ",
+            "e "
+        ],
+        [
+            "ente ",
+            "e "
+        ],
+        [
+            "P",
+            "re"
+        ],
+        [
+            "relações ",
+            "entre "
+        ],
+        [
+            "ter",
+            "m"
+        ],
+        [
+            "at",
+            "em"
+        ],
+        [
+            "á",
+            "tic"
+        ],
+        [
+            ". ",
+            "Con"
+        ],
+        [
+            "jun",
+            "ções "
+        ],
+        [
+            "conec",
+            "tar "
+        ],
+        [
+            "ativ",
+            "as: "
+        ],
+        [
+            "o de ",
+            "um "
+        ],
+        [
+            "o de um ",
+            "verb"
+        ],
+        [
+            "o de um verb",
+            "o "
+        ],
+        [
+            "l",
+            "oc"
+        ],
+        [
+            "fras",
+            "e "
+        ],
+        [
+            "compl",
+            "em"
+        ],
+        [
+            "s",
+            "em "
+        ],
+        [
+            "a ",
+            "n"
+        ],
+        [
+            "idad",
+            "e "
+        ],
+        [
+            "ânci",
+            "a "
+        ],
+        [
+            "estabelec",
+            "e "
+        ],
+        [
+            "relacion",
+            "adas "
+        ],
+        [
+            "verb",
+            "al "
+        ],
+        [
+            "relação ",
+            "entre "
+        ],
+        [
+            "clar",
+            "ez"
+        ],
+        [
+            "u",
+            "ação "
+        ],
+        [
+            "v",
+            "í"
+        ],
+        [
+            "a ",
+            "se"
+        ],
+        [
+            "du",
+            "z"
+        ],
+        [
+            "ex",
+            "pl"
+        ],
+        [
+            "par",
+            "t"
+        ],
+        [
+            "ac",
+            "r"
+        ],
+        [
+            "acr",
+            "esc"
+        ],
+        [
+            "tex",
+            "to"
+        ],
+        [
+            "xítonas ",
+            "são palavras "
+        ],
+        [
+            "xítonas são palavras ",
+            "cuj"
+        ],
+        [
+            "xítonas são palavras cuj",
+            "a "
+        ],
+        [
+            "última ",
+            "sílab"
+        ],
+        [
+            "última sílab",
+            "a é "
+        ],
+        [
+            "última sílaba é ",
+            "a m"
+        ],
+        [
+            "última sílaba é a m",
+            "ais "
+        ],
+        [
+            "última sílaba é a mais ",
+            "for"
+        ],
+        [
+            "última sílaba é a mais for",
+            "te"
+        ],
+        [
+            "der",
+            "iv"
+        ],
+        [
+            "deriv",
+            "ação "
+        ],
+        [
+            "a par",
+            "tir "
+        ],
+        [
+            "o ",
+            "ao "
+        ],
+        [
+            "fel",
+            "iz"
+        ],
+        [
+            "in",
+            "ônim"
+        ],
+        [
+            "apresent",
+            "am "
+        ],
+        [
+            "signific",
+            "ados "
+        ],
+        [
+            "i",
+            "gu"
+        ],
+        [
+            "palavra ",
+            "pode "
+        ],
+        [
+            "L",
+            "ingu"
+        ],
+        [
+            "ag",
+            "em"
+        ],
+        [
+            "com",
+            "par"
+        ],
+        [
+            "íci",
+            "t"
+        ],
+        [
+            "li",
+            "ter"
+        ],
+        [
+            "se",
+            "qu"
+        ],
+        [
+            "Um ",
+            "texto "
+        ],
+        [
+            "com",
+            "b"
+        ],
+        [
+            "comb",
+            "in"
+        ],
+        [
+            "compre",
+            "ens"
+        ],
+        [
+            "compre",
+            "en"
+        ],
+        [
+            "ar ",
+            "o "
+        ],
+        [
+            "signific",
+            "ad"
+        ],
+        [
+            "so",
+            "ci"
+        ],
+        [
+            "oc",
+            "ab"
+        ],
+        [
+            "ocab",
+            "ul"
+        ],
+        [
+            "ocabul",
+            "ári"
+        ],
+        [
+            "pode ",
+            "represent"
+        ],
+        [
+            "D",
+            "IA"
+        ],
+        [
+            "DIA",
+            "L"
+        ],
+        [
+            "DIAL",
+            "O"
+        ],
+        [
+            "DIALO",
+            "G"
+        ],
+        [
+            "DIALOG",
+            "O "
+        ],
+        [
+            "DIALOGO ",
+            "EN"
+        ],
+        [
+            "DIALOGO EN",
+            "T"
+        ],
+        [
+            "DIALOGO ENT",
+            "RE"
+        ],
+        [
+            "DIALOGO ENTRE",
+            " UM "
+        ],
+        [
+            "os",
+            "t"
+        ],
+        [
+            "s",
+            "ab"
+        ],
+        [
+            "ao ",
+            "centro de ajuda "
+        ],
+        [
+            "a per",
+            "to "
+        ],
+        [
+            "a perto ",
+            "de "
+        ],
+        [
+            "a perto de ",
+            "L"
+        ],
+        [
+            "a perto de L",
+            "i"
+        ],
+        [
+            "a perto de Li",
+            "ec"
+        ],
+        [
+            "a perto de Liec",
+            "h"
+        ],
+        [
+            "a perto de Liech",
+            "ten"
+        ],
+        [
+            "a perto de Liechten",
+            "st"
+        ],
+        [
+            "a perto de Liechtenst",
+            "ein"
+        ],
+        [
+            "a perto de Liechtenstein",
+            ".\nRECEPCIONISTA: "
+        ],
+        [
+            "W",
+            "ar"
+        ],
+        [
+            "War",
+            "t"
+        ],
+        [
+            "Wart",
+            "au"
+        ],
+        [
+            "?\n",
+            "REFUGIADO: "
+        ],
+        [
+            "dad",
+            "e, "
+        ],
+        [
+            "s",
+            "ei "
+        ],
+        [
+            "d",
+            "ei"
+        ],
+        [
+            "dei",
+            "x"
+        ],
+        [
+            "ou ",
+            "uma "
+        ],
+        [
+            "a",
+            "pen"
+        ],
+        [
+            "est",
+            "av"
+        ],
+        [
+            "nom",
+            "e "
+        ],
+        [
+            "do ",
+            "seu "
+        ],
+        [
+            "do seu ",
+            "pai"
+        ],
+        [
+            "P",
+            "oss"
+        ],
+        [
+            "Poss",
+            "o "
+        ],
+        [
+            "no ",
+            "sistem"
+        ],
+        [
+            "f",
+            "o"
+        ],
+        [
+            "fo",
+            "i "
+        ],
+        [
+            "am",
+            "in"
+        ],
+        [
+            "amin",
+            "h"
+        ],
+        [
+            "S",
+            "te"
+        ],
+        [
+            "Ste",
+            "f"
+        ],
+        [
+            "Stef",
+            "an"
+        ],
+        [
+            "Stefan",
+            " "
+        ],
+        [
+            "W",
+            "ei"
+        ],
+        [
+            "Wei",
+            "ss"
+        ],
+        [
+            "C",
+            "er"
+        ],
+        [
+            "..",
+            ". E"
+        ],
+        [
+            "... E",
+            "nt"
+        ],
+        [
+            "mu",
+            "d"
+        ],
+        [
+            "b",
+            "as"
+        ],
+        [
+            "bas",
+            "tant"
+        ],
+        [
+            "di",
+            "a "
+        ],
+        [
+            "min",
+            "ha "
+        ],
+        [
+            "c",
+            "ri"
+        ],
+        [
+            "un",
+            "i"
+        ],
+        [
+            "a ",
+            "na "
+        ],
+        [
+            "di",
+            "a"
+        ],
+        [
+            "?\n",
+            "RECEPCIONISTA: "
+        ],
+        [
+            "re",
+            "alm"
+        ],
+        [
+            "pos",
+            "s"
+        ],
+        [
+            "até ",
+            "lá"
+        ],
+        [
+            "trans",
+            "por"
+        ],
+        [
+            "transpor",
+            "te "
+        ],
+        [
+            "pr",
+            "ó"
+        ],
+        [
+            "pró",
+            "pr"
+        ],
+        [
+            "própr",
+            "i"
+        ],
+        [
+            "dev",
+            "e "
+        ],
+        [
+            "ôn",
+            "i"
+        ],
+        [
+            "ôni",
+            "bu"
+        ],
+        [
+            "ônibu",
+            "s "
+        ],
+        [
+            "N",
+            "ão "
+        ],
+        [
+            "ação",
+            ", "
+        ],
+        [
+            "ação, ",
+            "m"
+        ],
+        [
+            "está ",
+            "mui"
+        ],
+        [
+            "está mui",
+            "to "
+        ],
+        [
+            "c",
+            "ent"
+        ],
+        [
+            "E",
+            "nt"
+        ],
+        [
+            "ão",
+            ". "
+        ],
+        [
+            "ação",
+            ".\n\n"
+        ],
+        [
+            "is",
+            "s"
+        ],
+        [
+            "n",
+            "ada "
+        ],
+        [
+            " ",
+            "o "
+        ],
+        [
+            "p",
+            "ag"
+        ],
+        [
+            ".\n",
+            "TERAPEUTA: "
+        ],
+        [
+            "er",
+            "r"
+        ],
+        [
+            "ag",
+            "or"
+        ],
+        [
+            "o ",
+            "en"
+        ],
+        [
+            "or",
+            "m"
+        ],
+        [
+            "li",
+            "b"
+        ],
+        [
+            "lib",
+            "er"
+        ],
+        [
+            "o ",
+            "para "
+        ],
+        [
+            "C",
+            "lar"
+        ],
+        [
+            "i",
+            "s "
+        ],
+        [
+            "L",
+            "íngu"
+        ],
+        [
+            "Língu",
+            "a "
+        ],
+        [
+            "Língua ",
+            "Portugu"
+        ],
+        [
+            "Língua Portugu",
+            "es"
+        ],
+        [
+            "a",
+            "\n\n"
+        ],
+        [
+            "1",
+            ". "
+        ],
+        [
+            "I",
+            "nt"
+        ],
+        [
+            "a\n\nA ",
+            "língua "
+        ],
+        [
+            "a\n\nA língua ",
+            "portugu"
+        ],
+        [
+            "a\n\nA língua portugu",
+            "es"
+        ],
+        [
+            "a é ",
+            "uma "
+        ],
+        [
+            "a",
+            "ti"
+        ],
+        [
+            ". ",
+            "El"
+        ],
+        [
+            "a ",
+            "das "
+        ],
+        [
+            "di",
+            "st"
+        ],
+        [
+            "por ",
+            "diferentes "
+        ],
+        [
+            "país",
+            "es "
+        ],
+        [
+            "cont",
+            "in"
+        ],
+        [
+            "é ",
+            "a "
+        ],
+        [
+            "fic",
+            "i"
+        ],
+        [
+            "al ",
+            "de "
+        ],
+        [
+            "B",
+            "ras"
+        ],
+        [
+            "Bras",
+            "i"
+        ],
+        [
+            "Brasi",
+            "l, "
+        ],
+        [
+            "Por",
+            "tu"
+        ],
+        [
+            "Portu",
+            "g"
+        ],
+        [
+            "o",
+            "ç"
+        ],
+        [
+            "am",
+            "bi"
+        ],
+        [
+            ", ",
+            "S"
+        ],
+        [
+            "regr",
+            "as "
+        ],
+        [
+            "est",
+            "ru"
+        ],
+        [
+            "per",
+            "mit"
+        ],
+        [
+            "express",
+            "ar "
+        ],
+        [
+            "informações ",
+            "e con"
+        ],
+        [
+            "informações e con",
+            "hecim"
+        ],
+        [
+            "ent",
+            "os"
+        ],
+        [
+            ".\n\nA ",
+            "comunicação "
+        ],
+        [
+            "de ",
+            "maneira "
+        ],
+        [
+            "al ",
+            "ou "
+        ],
+        [
+            "escrit",
+            "a. "
+        ],
+        [
+            "Na ",
+            "comunicação "
+        ],
+        [
+            "utiliz",
+            "amos "
+        ],
+        [
+            "letr",
+            "as, "
+        ],
+        [
+            "O",
+            "r"
+        ],
+        [
+            "to",
+            "gra"
+        ],
+        [
+            "togra",
+            "fi"
+        ],
+        [
+            "al",
+            "fabe"
+        ],
+        [
+            "A",
+            ", "
+        ],
+        [
+            "E",
+            ", "
+        ],
+        [
+            "I",
+            ", "
+        ],
+        [
+            "podem ser ",
+            "cl"
+        ],
+        [
+            "podem ser cl",
+            "assi"
+        ],
+        [
+            "podem ser classi",
+            "fic"
+        ],
+        [
+            "fun",
+            "d"
+        ],
+        [
+            "fund",
+            "ament"
+        ],
+        [
+            "ais ",
+            "para "
+        ],
+        [
+            "ação ",
+            "das "
+        ],
+        [
+            "sílab",
+            "as"
+        ],
+        [
+            "as ",
+            "d"
+        ],
+        [
+            ".\n\nA ",
+            "or"
+        ],
+        [
+            "as ",
+            "palavras "
+        ],
+        [
+            "grá",
+            "fico"
+        ],
+        [
+            "pron",
+            "ú"
+        ],
+        [
+            "pronú",
+            "nci"
+        ],
+        [
+            "pronúnci",
+            "a e "
+        ],
+        [
+            "determin",
+            "adas "
+        ],
+        [
+            "pr",
+            "in"
+        ],
+        [
+            "prin",
+            "cip"
+        ],
+        [
+            "princip",
+            "ais "
+        ],
+        [
+            "utiliz",
+            "ados em "
+        ],
+        [
+            "o ",
+            "acento "
+        ],
+        [
+            "cir",
+            "c"
+        ],
+        [
+            "circ",
+            "un"
+        ],
+        [
+            "o e ",
+            "o "
+        ],
+        [
+            "a",
+            "f"
+        ],
+        [
+            "af",
+            "é"
+        ],
+        [
+            "â",
+            "m"
+        ],
+        [
+            "âm",
+            "p"
+        ],
+        [
+            "âmp",
+            "ad"
+        ],
+        [
+            "a.\n- ",
+            "C"
+        ],
+        [
+            "or",
+            "ação"
+        ],
+        [
+            "são palavras ",
+            "utilizadas "
+        ],
+        [
+            "são palavras utilizadas ",
+            "para "
+        ],
+        [
+            "es, ",
+            "objet"
+        ],
+        [
+            "os",
+            ".\n\nExempl"
+        ],
+        [
+            "fel",
+            "ic"
+        ],
+        [
+            ".\n\nOs ",
+            "su"
+        ],
+        [
+            ".\n\nOs su",
+            "bstantivos "
+        ],
+        [
+            "diferentes ",
+            "man"
+        ],
+        [
+            "diferentes man",
+            "ei"
+        ],
+        [
+            "am ",
+            "seres ou "
+        ],
+        [
+            "M",
+            "ari"
+        ],
+        [
+            "an",
+            "im"
+        ],
+        [
+            "idad",
+            "es "
+        ],
+        [
+            "con",
+            "sider"
+        ],
+        [
+            "consider",
+            "ados "
+        ],
+        [
+            "in",
+            "depend"
+        ],
+        [
+            "im",
+            "ag"
+        ],
+        [
+            "ári",
+            "os"
+        ],
+        [
+            "á",
+            "r"
+        ],
+        [
+            "ár",
+            "v"
+        ],
+        [
+            "árv",
+            "or"
+        ],
+        [
+            "árvor",
+            "e, "
+        ],
+        [
+            "ad",
+            "a e "
+        ],
+        [
+            "st",
+            "r"
+        ],
+        [
+            "qu",
+            "alidad"
+        ],
+        [
+            "qualidad",
+            "es, "
+        ],
+        [
+            "t",
+            "ri"
+        ],
+        [
+            "tri",
+            "st"
+        ],
+        [
+            "trist",
+            "ez"
+        ],
+        [
+            "m",
+            "es"
+        ],
+        [
+            "mes",
+            "ma "
+        ],
+        [
+            "b",
+            "li"
+        ],
+        [
+            "tamb",
+            "ém "
+        ],
+        [
+            "4",
+            ". A"
+        ],
+        [
+            "r",
+            "tig"
+        ],
+        [
+            "acompanh",
+            "am "
+        ],
+        [
+            "determin",
+            "ando "
+        ],
+        [
+            ".\n\nOs ",
+            "ar"
+        ],
+        [
+            ".\n\nOs ar",
+            "tig"
+        ],
+        [
+            ".\n\nOs artig",
+            "os "
+        ],
+        [
+            "definidos ",
+            "são: "
+        ],
+        [
+            "ado.\n- ",
+            "Uma "
+        ],
+        [
+            ".\n- ",
+            "As "
+        ],
+        [
+            "est",
+            "ão "
+        ],
+        [
+            "cachor",
+            "r"
+        ],
+        [
+            "cachorr",
+            "o "
+        ],
+        [
+            "tr",
+            "av"
+        ],
+        [
+            "trav",
+            "ess"
+        ],
+        [
+            "d",
+            "jetiv"
+        ],
+        [
+            "at",
+            "ribu"
+        ],
+        [
+            "os.\n\n",
+            "El"
+        ],
+        [
+            "os.\n\nEl",
+            "es "
+        ],
+        [
+            "os.\n\nEles ",
+            "podem indicar "
+        ],
+        [
+            "est",
+            "ad"
+        ],
+        [
+            "estad",
+            "os, "
+        ],
+        [
+            "de",
+            ".\n- "
+        ],
+        [
+            "r",
+            "á"
+        ],
+        [
+            "p",
+            "id"
+        ],
+        [
+            "a ",
+            "inteligente.\n- "
+        ],
+        [
+            "ad",
+            "jetiv"
+        ],
+        [
+            "podem ",
+            "variar "
+        ],
+        [
+            "gêner",
+            "o e "
+        ],
+        [
+            "gênero e ",
+            "númer"
+        ],
+        [
+            "ar ",
+            "com "
+        ],
+        [
+            "intelig",
+            "entes"
+        ],
+        [
+            "6",
+            ". "
+        ],
+        [
+            "express",
+            "am "
+        ],
+        [
+            "na",
+            "tu"
+        ],
+        [
+            "natu",
+            "re"
+        ],
+        [
+            "nature",
+            "z"
+        ],
+        [
+            "acont",
+            "ecim"
+        ],
+        [
+            "er",
+            ", "
+        ],
+        [
+            "ar",
+            ", "
+        ],
+        [
+            "ti",
+            "r"
+        ],
+        [
+            ", ",
+            "per"
+        ],
+        [
+            "ch",
+            "o"
+        ],
+        [
+            "acontec",
+            "er"
+        ],
+        [
+            "de ",
+            "a"
+        ],
+        [
+            "de a",
+            "cor"
+        ],
+        [
+            "de acor",
+            "do "
+        ],
+        [
+            "de acordo ",
+            "com "
+        ],
+        [
+            "tem",
+            "p"
+        ],
+        [
+            "eira ",
+            "conjugação: verbos terminados em -"
+        ],
+        [
+            "ar",
+            ".\n- "
+        ],
+        [
+            "gu",
+            "n"
+        ],
+        [
+            "P",
+            "ar"
+        ],
+        [
+            "qu",
+            "ando "
+        ],
+        [
+            "p",
+            "ass"
+        ],
+        [
+            ". Exemplo: Eu ",
+            "estud"
+        ],
+        [
+            "a",
+            "in"
+        ],
+        [
+            "ain",
+            "da "
+        ],
+        [
+            "apresent",
+            "ar uma "
+        ],
+        [
+            "ativ",
+            "o expressa "
+        ],
+        [
+            "cer",
+            "t"
+        ],
+        [
+            "h",
+            "ip"
+        ],
+        [
+            "d",
+            "ú"
+        ],
+        [
+            "dú",
+            "v"
+        ],
+        [
+            "dúv",
+            "id"
+        ],
+        [
+            "possi",
+            "bi"
+        ],
+        [
+            "possibi",
+            "l"
+        ],
+        [
+            "T",
+            "al"
+        ],
+        [
+            "Tal",
+            "vez "
+        ],
+        [
+            "ens",
+            ", "
+        ],
+        [
+            "p",
+            "e"
+        ],
+        [
+            "d",
+            "id"
+        ],
+        [
+            "in",
+            "stru"
+        ],
+        [
+            "Est",
+            "u"
+        ],
+        [
+            "7",
+            ". "
+        ],
+        [
+            "Pr",
+            "on"
+        ],
+        [
+            "es",
+            "\n\n"
+        ],
+        [
+            "sti",
+            "tu"
+        ],
+        [
+            "os",
+            ".\n\nOs pronomes "
+        ],
+        [
+            "pesso",
+            "as do "
+        ],
+        [
+            "pessoas do ",
+            "dis"
+        ],
+        [
+            "pessoas do dis",
+            "cur"
+        ],
+        [
+            "pessoas do discur",
+            "so"
+        ],
+        [
+            "os ",
+            "indicam "
+        ],
+        [
+            "relação ",
+            "de "
+        ],
+        [
+            "u",
+            ", "
+        ],
+        [
+            "n",
+            "oss"
+        ],
+        [
+            "a",
+            ".\n\nOs pronomes "
+        ],
+        [
+            "a",
+            "qu"
+        ],
+        [
+            "inter",
+            "ro"
+        ],
+        [
+            "interro",
+            "g"
+        ],
+        [
+            "per",
+            "gu"
+        ],
+        [
+            "pergu",
+            "nt"
+        ],
+        [
+            "co",
+            "is"
+        ],
+        [
+            "mo",
+            "dific"
+        ],
+        [
+            "tem",
+            "po"
+        ],
+        [
+            "po",
+            "is"
+        ],
+        [
+            "e",
+            ".\n\nAdvérbios de "
+        ],
+        [
+            "ament",
+            "e, "
+        ],
+        [
+            "int",
+            "ens"
+        ],
+        [
+            "intens",
+            "idade"
+        ],
+        [
+            "c",
+            "a e "
+        ],
+        [
+            "d",
+            "o.\n- "
+        ],
+        [
+            "ci",
+            "on"
+        ],
+        [
+            "9",
+            ". "
+        ],
+        [
+            "Pre",
+            "posi"
+        ],
+        [
+            "ções",
+            "\n\n"
+        ],
+        [
+            "estabelec",
+            "em "
+        ],
+        [
+            "estabelecem ",
+            "relações entre "
+        ],
+        [
+            "ant",
+            "e, "
+        ],
+        [
+            "ent",
+            "re"
+        ],
+        [
+            "so",
+            "b"
+        ],
+        [
+            "m",
+            "atem"
+        ],
+        [
+            "matem",
+            "átic"
+        ],
+        [
+            "es",
+            "co"
+        ],
+        [
+            "esco",
+            "l"
+        ],
+        [
+            ".\n- ",
+            "A "
+        ],
+        [
+            "a",
+            ".\n\n## 1"
+        ],
+        [
+            "or",
+            "ações "
+        ],
+        [
+            ".\n\nAs con",
+            "junções "
+        ],
+        [
+            "ativ",
+            "as "
+        ],
+        [
+            "A",
+            "l"
+        ],
+        [
+            "Con",
+            "c"
+        ],
+        [
+            "portant",
+            "o, "
+        ],
+        [
+            "l",
+            "og"
+        ],
+        [
+            "por",
+            "que, "
+        ],
+        [
+            "de ",
+            "outr"
+        ],
+        [
+            "i",
+            "on"
+        ],
+        [
+            "b",
+            "or"
+        ],
+        [
+            " ",
+            "de "
+        ],
+        [
+            "tu",
+            "ra "
+        ],
+        [
+            "é ",
+            "uma "
+        ],
+        [
+            "ístic",
+            "a "
+        ],
+        [
+            "ada ",
+            "em "
+        ],
+        [
+            "que ",
+            "trans"
+        ],
+        [
+            "que trans",
+            "mit"
+        ],
+        [
+            "uma ",
+            "mens"
+        ],
+        [
+            "determin",
+            "ado "
+        ],
+        [
+            "ente ",
+            "apresenta "
+        ],
+        [
+            "pre",
+            "dic"
+        ],
+        [
+            "é ",
+            "o "
+        ],
+        [
+            "de",
+            "clar"
+        ],
+        [
+            "sujei",
+            "to"
+        ],
+        [
+            "re",
+            "u "
+        ],
+        [
+            "reu ",
+            "pel"
+        ],
+        [
+            "reu pel",
+            "o "
+        ],
+        [
+            "reu pelo ",
+            "par"
+        ],
+        [
+            "reu pelo par",
+            "que"
+        ],
+        [
+            ".\n\nO ",
+            "obje"
+        ],
+        [
+            ".\n\nO obje",
+            "to "
+        ],
+        [
+            "di",
+            "re"
+        ],
+        [
+            "dire",
+            "to "
+        ],
+        [
+            "direto ",
+            "complem"
+        ],
+        [
+            "direto complem",
+            "enta "
+        ],
+        [
+            "direto complementa ",
+            "o "
+        ],
+        [
+            "direto complementa o ",
+            "sentid"
+        ],
+        [
+            "direto complementa o sentid",
+            "o de um verbo "
+        ],
+        [
+            "ec",
+            "ess"
+        ],
+        [
+            "pre",
+            "posição "
+        ],
+        [
+            "preposição ",
+            "ob"
+        ],
+        [
+            "preposição ob",
+            "rig"
+        ],
+        [
+            "preposição obrig",
+            "at"
+        ],
+        [
+            "preposição obrigat",
+            "óri"
+        ],
+        [
+            "preposição obrigatóri",
+            "a.\n\nExemplo: "
+        ],
+        [
+            "ou ",
+            "um "
+        ],
+        [
+            "m",
+            "ú"
+        ],
+        [
+            "mú",
+            "s"
+        ],
+        [
+            "mús",
+            "ic"
+        ],
+        [
+            "2",
+            ". Con"
+        ],
+        [
+            "concord",
+            "ância "
+        ],
+        [
+            "a.\n- ",
+            "Os "
+        ],
+        [
+            "a.\n- Os ",
+            "menin"
+        ],
+        [
+            "a.\n- Os menin",
+            "os "
+        ],
+        [
+            "a ",
+            "relação entre "
+        ],
+        [
+            "o ",
+            "estud"
+        ],
+        [
+            "ens",
+            "in"
+        ],
+        [
+            "im",
+            "portant"
+        ],
+        [
+            "important",
+            "e "
+        ],
+        [
+            "fras",
+            "es"
+        ],
+        [
+            "fin",
+            "al "
+        ],
+        [
+            "ví",
+            "r"
+        ],
+        [
+            "vír",
+            "gu"
+        ],
+        [
+            "vírgu",
+            "l"
+        ],
+        [
+            "vírgul",
+            "a se"
+        ],
+        [
+            "vírgula se",
+            "para "
+        ],
+        [
+            "en",
+            "um"
+        ],
+        [
+            "enum",
+            "er"
+        ],
+        [
+            "i",
+            "so"
+        ],
+        [
+            "iso",
+            "l"
+        ],
+        [
+            "express",
+            "ões"
+        ],
+        [
+            ".\n\nO pont",
+            "o de "
+        ],
+        [
+            "ên",
+            "f"
+        ],
+        [
+            "ênf",
+            "as"
+        ],
+        [
+            "su",
+            "r"
+        ],
+        [
+            "os ",
+            "int"
+        ],
+        [
+            "part",
+            "es "
+        ],
+        [
+            "de ",
+            "um "
+        ],
+        [
+            "su",
+            "s"
+        ],
+        [
+            "os, ",
+            "expressões "
+        ],
+        [
+            "par",
+            "tic"
+        ],
+        [
+            "as ",
+            "em "
+        ],
+        [
+            "no ",
+            "texto"
+        ],
+        [
+            "relacionadas ",
+            "à "
+        ],
+        [
+            "última sílaba é a mais forte",
+            ".\n\nExemplos: "
+        ],
+        [
+            "f",
+            "á"
+        ],
+        [
+            "o",
+            "xítonas são palavras cuja "
+        ],
+        [
+            "ant",
+            "e"
+        ],
+        [
+            "rece",
+            "b"
+        ],
+        [
+            "p",
+            "ú"
+        ],
+        [
+            "ação ",
+            "de "
+        ],
+        [
+            "proc",
+            "ess"
+        ],
+        [
+            ".\n\nA ",
+            "derivação "
+        ],
+        [
+            "pre",
+            "fix"
+        ],
+        [
+            "al ",
+            "acresc"
+        ],
+        [
+            "al acresc",
+            "enta "
+        ],
+        [
+            "al acrescenta ",
+            "um "
+        ],
+        [
+            "o ",
+            "da "
+        ],
+        [
+            "palavr",
+            "a.\n\nExemplo: "
+        ],
+        [
+            "palavra.\n\nExemplo: ",
+            "feliz"
+        ],
+        [
+            "palavra.\n\nExemplo: feliz",
+            " e "
+        ],
+        [
+            "su",
+            "fix"
+        ],
+        [
+            "as ou ",
+            "m"
+        ],
+        [
+            "d",
+            "a"
+        ],
+        [
+            "u",
+            "v"
+        ],
+        [
+            "S",
+            "inônim"
+        ],
+        [
+            "nt",
+            "ônim"
+        ],
+        [
+            "os são palavras que ",
+            "apresentam "
+        ],
+        [
+            "os são palavras que apresentam ",
+            "significados "
+        ],
+        [
+            "semelh",
+            "ant"
+        ],
+        [
+            "semelhant",
+            "es, "
+        ],
+        [
+            "depend",
+            "endo "
+        ],
+        [
+            "on",
+            "i"
+        ],
+        [
+            "to e ",
+            "b"
+        ],
+        [
+            "el",
+            "o.\n- "
+        ],
+        [
+            "palavra pode ",
+            "apresentar "
+        ],
+        [
+            "o ",
+            "contexto "
+        ],
+        [
+            "em ",
+            "que "
+        ],
+        [
+            "em que ",
+            "é "
+        ],
+        [
+            "em que é ",
+            "utiliz"
+        ],
+        [
+            "em que é utiliz",
+            "ada"
+        ],
+        [
+            "F",
+            "igu"
+        ],
+        [
+            "Figu",
+            "ras de "
+        ],
+        [
+            "Lingu",
+            "agem"
+        ],
+        [
+            "re",
+            "cur"
+        ],
+        [
+            "recur",
+            "s"
+        ],
+        [
+            "recurs",
+            "os "
+        ],
+        [
+            "recursos ",
+            "utilizados para "
+        ],
+        [
+            "duz",
+            "ir "
+        ],
+        [
+            "de ",
+            "comunicação"
+        ],
+        [
+            "compar",
+            "ação "
+        ],
+        [
+            "expl",
+            "ícit"
+        ],
+        [
+            "A",
+            "quele "
+        ],
+        [
+            "Aquele ",
+            "h"
+        ],
+        [
+            "Aquele h",
+            "om"
+        ],
+        [
+            "Aquele hom",
+            "em "
+        ],
+        [
+            "r",
+            "oc"
+        ],
+        [
+            "roc",
+            "h"
+        ],
+        [
+            "roch",
+            "a.\n\nA "
+        ],
+        [
+            "O ",
+            "v"
+        ],
+        [
+            "ant",
+            "e "
+        ],
+        [
+            "cuj",
+            "o "
+        ],
+        [
+            "signific",
+            "ado "
+        ],
+        [
+            "T",
+            "ex"
+        ],
+        [
+            "uma ",
+            "sequ"
+        ],
+        [
+            "uma sequ",
+            "ênci"
+        ],
+        [
+            "ção ",
+            "apresenta "
+        ],
+        [
+            "env",
+            "ol"
+        ],
+        [
+            "envol",
+            "v"
+        ],
+        [
+            "envolv",
+            "e "
+        ],
+        [
+            "idei",
+            "as e "
+        ],
+        [
+            "o",
+            ".\n\nA "
+        ],
+        [
+            "C",
+            "o"
+        ],
+        [
+            "es",
+            "ão "
+        ],
+        [
+            "er",
+            "ênci"
+        ],
+        [
+            "fras",
+            "es "
+        ],
+        [
+            "par",
+            "á"
+        ],
+        [
+            "pará",
+            "gra"
+        ],
+        [
+            "parágra",
+            "f"
+        ],
+        [
+            "lingu",
+            "ísticas "
+        ],
+        [
+            "al ",
+            "está "
+        ],
+        [
+            "al está ",
+            "relacion"
+        ],
+        [
+            "al está relacion",
+            "ada "
+        ],
+        [
+            "con",
+            "stru"
+        ],
+        [
+            "compreens",
+            "ível"
+        ],
+        [
+            ".\n\n",
+            "Um texto "
+        ],
+        [
+            ".\n\nUm texto ",
+            "co"
+        ],
+        [
+            "informações ",
+            "que "
+        ],
+        [
+            "faz",
+            "em "
+        ],
+        [
+            "so",
+            ", "
+        ],
+        [
+            "c",
+            "ap"
+        ],
+        [
+            "cap",
+            "aci"
+        ],
+        [
+            "capaci",
+            "dad"
+        ],
+        [
+            "capacidad",
+            "e "
+        ],
+        [
+            "capacidade ",
+            "de "
+        ],
+        [
+            "er ",
+            "informações "
+        ],
+        [
+            "di",
+            "ret"
+        ],
+        [
+            "diret",
+            "amente "
+        ],
+        [
+            "dev",
+            "e con"
+        ],
+        [
+            "deve con",
+            "sider"
+        ],
+        [
+            "re",
+            "g"
+        ],
+        [
+            "u",
+            "p"
+        ],
+        [
+            "contex",
+            "t"
+        ],
+        [
+            "depen",
+            "de "
+        ],
+        [
+            "co",
+            "ti"
+        ],
+        [
+            "coti",
+            "di"
+        ],
+        [
+            "cotidi",
+            "an"
+        ],
+        [
+            "língu",
+            "a e "
+        ],
+        [
+            "se",
+            "us "
+        ],
+        [
+            "F",
+            "ras"
+        ],
+        [
+            "trans",
+            "mi"
+        ],
+        [
+            "transmi",
+            "tir "
+        ],
+        [
+            "das ",
+            "palavras "
+        ],
+        [
+            "significad",
+            "o de uma "
+        ],
+        [
+            "encontr",
+            "ou "
+        ],
+        [
+            ".\n\n",
+            "E"
+        ],
+        [
+            "as",
+            ".\n\nA linguagem "
+        ],
+        [
+            "mens",
+            "ag"
+        ],
+        [
+            "verbal ",
+            "utiliza "
+        ],
+        [
+            "Ex",
+            "press"
+        ],
+        [
+            "corr",
+            "esp"
+        ],
+        [
+            "corresp",
+            "onde "
+        ],
+        [
+            "an",
+            "c"
+        ],
+        [
+            "pode represent",
+            "ar uma "
+        ],
+        [
+            "par",
+            "te "
+        ]
+    ],
+    "special_tokens": {
+        "unk": "<unk>"
+    }
+}

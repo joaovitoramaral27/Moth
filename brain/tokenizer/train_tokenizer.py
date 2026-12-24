@@ -115,7 +115,7 @@ class TokenizerTrainer:
             )
         vocab = {
             token: token_id
-            for token_id, token in enumerate(vocabulary)
+            for token_id, token in enumerate(sorted(vocabulary))
         }
         os.makedirs(os.path.dirname(self.output_path),exist_ok=True)
         tokenizer_data = {"vocab": vocab,
